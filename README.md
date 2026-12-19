@@ -21,6 +21,8 @@ Clean, futuristic cities. Each biome's town may have a flavour of its own, such 
 
 A kit for another biome's town is a new folder under `Kits/`.
 
+[Where assets come from](Sources.md) says which libraries may be used, and which kits are made here.
+
 ## Rules
 
 1. **CC0 only, for anything taken from elsewhere.** Nothing with an attribution, share-alike or non-commercial term, and nothing whose licence cannot be read at its source.
