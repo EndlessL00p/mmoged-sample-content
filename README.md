@@ -21,7 +21,7 @@ Clean, futuristic cities. Each biome's town may have a flavour of its own, such 
 
 A kit for another biome's town is a new folder under `Kits/`.
 
-[Where assets come from](Sources.md) says which libraries may be used, and which kits are made here.
+[Where assets come from](Sources.md) says which libraries may be used, and which kits are made here. [Making the kits](AssetsHandover.md) is the brief for whoever makes them: each piece's size and origin, the materials' names, the triangle budgets and the checks.
 
 ## Rules
 
