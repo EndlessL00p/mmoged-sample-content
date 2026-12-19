@@ -25,7 +25,7 @@ A kit for another biome's town is a new folder under `Kits/`.
 
 1. **CC0 only, for anything taken from elsewhere.** Nothing with an attribution, share-alike or non-commercial term, and nothing whose licence cannot be read at its source.
 2. **Every asset is in `Assets.yaml`,** with where it is from, who made it, its licence, the day it was fetched and what was changed. An asset without an entry does not belong here. Check the licence at the source when you add the asset, not from memory of the library.
-3. **Assets made for this repository** are entered too, as `Origin: Made`, with what they were made in and from. Their licence is the owner's to choose and is not set yet.
+3. **Assets made for this repository are CC0 too,** by the owner's decision of 19 December 2026: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), given to the public domain as the library assets are. They are entered as `Origin: Made`, with what they were made in and from. An asset made from others here names them, and all of those must be CC0 as well.
 4. **Large and binary files are in Git LFS.** `.gitattributes` lists the kinds; add a kind there before adding its first file. Run `git lfs install` once after cloning.
 5. **Names** follow the engine's: PascalCase folders and files, no spaces.
 6. **Textures** are sources, not cooked: PNG, or EXR for HDR. The engine's cook compresses them for each target.
