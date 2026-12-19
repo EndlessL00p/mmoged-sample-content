@@ -1,0 +1,22 @@
+# Every asset in this repository, and where it is from (README.md, rule 2).
+#
+# An asset taken from a library:
+#
+#   - Path: Materials/ConcretePanels        # a file, or a folder for everything in it
+#     Origin: Library
+#     Name: Concrete Panels 012             # its name at the source
+#     Source: https://example.org/asset     # the page it was fetched from
+#     Author: The author's name
+#     Licence: CC0-1.0                      # an SPDX identifier, read at the source
+#     Retrieved: 2026-12-19
+#     Changes: Resized to 2048, renamed     # or None
+#
+# An asset made for this repository:
+#
+#   - Path: Kits/CleanCity/WallPanelA.glb
+#     Origin: Made
+#     Author: Who made it
+#     Made: Blender 5.0, from Source/CleanCity/Walls.blend
+#     Uses: [Materials/ConcretePanels]      # the assets here it is built from
+
+Assets: []
