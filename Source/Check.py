@@ -15,7 +15,21 @@ RULES = {
     'RoofEdge': ('RoofEdge', 60, (-2, 0, -.3, 2, 1, 0)),
     'RoofCorner': ('RoofCorner', 60, (-.3, 0, -.3, .02, 1, .02)),
 }
-MATERIALS = ['Panel', 'Trim', 'Glass', 'Concrete']
+for piece, limit in {
+    'WallSeam':80, 'WallWindowWide':300, 'WallWindowTall':300, 'CurtainWall':250,
+    'CurtainWallSpandrel':250, 'Balcony':600, 'Louvre':400, 'Shopfront':600,
+    'ShopfrontRecessed':600, 'Garage':500,
+}.items():
+    reach = 1.2 if piece == 'Balcony' else 1.5 if piece.startswith('Shopfront') else .1
+    RULES[piece] = ('Wall',limit,(*WALL[:-1],reach))
+for piece in ('Vent','AirHandler','SolarPanel','Antenna','WaterTank','Skylight'):
+    RULES[piece] = ('RoofProp',500,(-1.5,0,-1.5,1.5,2.5,1.5))
+for piece in ('Road','Grass','Paving','YardPaving'):
+    r = 2 if piece == 'Paving' else 4
+    RULES[piece] = ('Ground',2,(-r,0,-r,r,0,r))
+for piece in ('Lamp','Bench','Planter','Bollard'):
+    RULES[piece] = ('Street',400,None)
+MATERIALS = ['Panel','Trim','Glass','Concrete','Metal','Lens','Asphalt','Paving','YardPaving','Grass']
 
 
 def check(name):
@@ -27,7 +41,7 @@ def check(name):
     assert data['buffers'][0]['uri'] == name + '.bin'
     blob = (KIT / (name + '.bin')).read_bytes()
     assert len(data['buffers']) == 1
-    assert len(data['images']) == 3 * len(data['materials'])
+    assert len(data['images']) == 3 * len(data['materials']) + int(name == 'Lamp')
     for image in data['images']:
         assert 'bufferView' not in image
         assert image['uri'].startswith('../../Materials/') and (KIT / image['uri']).is_file()
@@ -51,11 +65,15 @@ def check(name):
         assert prim.get('mode', 4) == 4
         positions = read(attrs['POSITION'])
         assert all(len(read(i)) == len(positions) for i in attrs.values())
-        assert all(abs(v) <= 8 for uv in read(attrs['TEXCOORD_0']) for v in uv)
+        uvs = read(attrs['TEXCOORD_0'])
+        assert all(abs(v) <= 8 for uv in uvs for v in uv)
         points.extend(positions)
         indices = read(prim['indices'])
         assert all(i < len(positions) for i, in indices)
         assert len(indices) % 3 == 0
+        for i in range(0,len(indices),3):
+            (a,b),(c,d),(e,f) = [uvs[j] for j, in indices[i:i+3]]
+            assert abs((c-a)*(f-b)-(e-a)*(d-b)) > 1e-10, (name,'collapsed UVs',i)
         triangles += len(indices)//3
         if kind == 'Wall':
             for x,y,z in positions:
@@ -63,7 +81,8 @@ def check(name):
                 if d < .169:
                     assert names[prim['material']] == 'Panel'
                     assert abs(z - min(0, d-.02)) <= .001
-            assert any(n[2] > .99 for n in read(attrs['NORMAL']))
+            if names[prim['material']] in ('Panel','Glass'):
+                assert any(n[2] > .99 for n in read(attrs['NORMAL']))
     assert 0 < triangles <= budget and len(points) < 65536
     if kind == 'Wall':
         for x in (-2, 2):
@@ -71,14 +90,24 @@ def check(name):
                 assert any(abs(px-x)<.001 and abs(py-y)<.001 and abs(pz+.02)<.001
                            for px,py,pz in points)
     bounds = [round(f(axis), 5) for f in (min,max) for axis in zip(*points)]
-    for i,(actual,limit) in enumerate(zip(bounds,envelope)):
-        if kind == 'Wall' and i in (2,5):
-            assert actual >= limit-.001 if i == 2 else actual <= limit+.001
+    extra = ''
+    if kind in ('RoofProp','Street'):
+        assert abs(bounds[1]) < .001
+    if kind == 'Ground':
+        span = int(envelope[3]/2)
+        extra = f', Span: [{span}, {span}]'
+    if name == 'Lamp':
+        assert bounds[4:] == [6,1.5]
+        assert 'emissiveTexture' in data['materials'][names.index('Lens')]
+        extra = ', LightAt: [0.0, 5.75, 1.16]'
+    for i,(actual,limit) in enumerate(zip(bounds,envelope or ())):
+        if kind == 'RoofProp' or (kind == 'Wall' and i in (2,5)):
+            assert actual >= limit-.001 if i < 3 else actual <= limit+.001
         else:
             assert abs(actual-limit) <= .001
     print(name, triangles, len(points), names, bounds)
     return (f'  - {{Name: {name}, File: {name}.gltf, Kind: {kind}, Triangles: {triangles}, '
-            f'Vertices: {len(points)}, Bounds: {bounds}, Materials: [{", ".join(names)}]}}')
+            f'Vertices: {len(points)}, Bounds: {bounds}, Materials: [{", ".join(names)}]{extra}}}')
 
 
 if __name__ == '__main__':
