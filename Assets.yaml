@@ -423,3 +423,98 @@ Assets:
     Author: OpenAI Codex
     Licence: CC0-1.0
     Made: Source/ArcCity/Surfaces.py with NumPy and Pillow
+  - Path: Kits/ArcCity/Cascade.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Porcelain
+      - Materials/Bronze
+      - Materials/Panorama
+  - Path: Kits/ArcCity/Crown.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Porcelain
+      - Materials/Bronze
+      - Materials/Panorama
+  - Path: Kits/ArcCity/Deck.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Bronze
+      - Materials/Cedar
+  - Path: Kits/ArcCity/Gallery.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Porcelain
+      - Materials/Bronze
+      - Materials/Panorama
+  - Path: Kits/ArcCity/Living.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Porcelain
+      - Materials/Bronze
+      - Materials/Panorama
+  - Path: Kits/ArcCity/Lobby.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Porcelain
+      - Materials/Bronze
+      - Materials/Panorama
+  - Path: Kits/ArcCity/Loft.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Porcelain
+      - Materials/Bronze
+      - Materials/Panorama
+  - Path: Kits/ArcCity/Pergola.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Cedar
+  - Path: Kits/ArcCity/Spire.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Porcelain
+      - Materials/Bronze
+      - Materials/Panorama
+  - Path: Kits/ArcCity/Terrace.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Porcelain
+      - Materials/Bronze
+  - Path: Kits/ArcCity/Wave.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Build.py
+    Uses:
+      - Materials/Porcelain
+      - Materials/Bronze
+      - Materials/Panorama

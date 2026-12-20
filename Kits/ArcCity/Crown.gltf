@@ -1,0 +1,404 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.3.43",
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "Crown"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Porcelain",
+      "normalTexture": {
+        "index": 1
+      },
+      "occlusionTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      }
+    },
+    {
+      "name": "Bronze",
+      "normalTexture": {
+        "index": 4
+      },
+      "occlusionTexture": {
+        "index": 5
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      }
+    },
+    {
+      "name": "Panorama",
+      "normalTexture": {
+        "index": 7
+      },
+      "occlusionTexture": {
+        "index": 8
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 6
+        },
+        "metallicRoughnessTexture": {
+          "index": 8
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Crown",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "TANGENT": 3
+          },
+          "indices": 4,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7,
+            "TANGENT": 8
+          },
+          "indices": 9,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 10,
+            "NORMAL": 11,
+            "TEXCOORD_0": 12,
+            "TANGENT": 13
+          },
+          "indices": 14,
+          "material": 2
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1418,
+      "max": [
+        10,
+        9,
+        6
+      ],
+      "min": [
+        -10,
+        0,
+        -6
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1418,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1418,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1418,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 3426,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 1326,
+      "max": [
+        10,
+        8.65999984741211,
+        5.885000228881836
+      ],
+      "min": [
+        -10,
+        0.3400000035762787,
+        -5.885000228881836
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 1326,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 1326,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 1326,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5123,
+      "count": 2784,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 202,
+      "max": [
+        9.845000267028809,
+        8.5649995803833,
+        5.704999923706055
+      ],
+      "min": [
+        -9.845000267028809,
+        0.4350000023841858,
+        -5.704999923706055
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5126,
+      "count": 202,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5126,
+      "count": 202,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5126,
+      "count": 202,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 14,
+      "componentType": 5123,
+      "count": 450,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 17016,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 17016,
+      "byteOffset": 17016,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 11344,
+      "byteOffset": 34032,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 22688,
+      "byteOffset": 45376,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 6852,
+      "byteOffset": 68064,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 15912,
+      "byteOffset": 74916,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 15912,
+      "byteOffset": 90828,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 10608,
+      "byteOffset": 106740,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 21216,
+      "byteOffset": 117348,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 5568,
+      "byteOffset": 138564,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 2424,
+      "byteOffset": 144132,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 2424,
+      "byteOffset": 146556,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1616,
+      "byteOffset": 148980,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 3232,
+      "byteOffset": 150596,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 900,
+      "byteOffset": 153828,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 154728,
+      "uri": "Crown.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "../../Materials/Porcelain/Porcelain_colour.png"
+    },
+    {
+      "uri": "../../Materials/Porcelain/Porcelain_n.png"
+    },
+    {
+      "uri": "../../Materials/Porcelain/Porcelain_orm.png"
+    },
+    {
+      "uri": "../../Materials/Bronze/Bronze_colour.png"
+    },
+    {
+      "uri": "../../Materials/Bronze/Bronze_n.png"
+    },
+    {
+      "uri": "../../Materials/Bronze/Bronze_orm.png"
+    },
+    {
+      "uri": "../../Materials/Panorama/Panorama_colour.png"
+    },
+    {
+      "uri": "../../Materials/Panorama/Panorama_n.png"
+    },
+    {
+      "uri": "../../Materials/Panorama/Panorama_orm.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    },
+    {
+      "source": 3,
+      "sampler": 0
+    },
+    {
+      "source": 4,
+      "sampler": 0
+    },
+    {
+      "source": 5,
+      "sampler": 0
+    },
+    {
+      "source": 6,
+      "sampler": 0
+    },
+    {
+      "source": 7,
+      "sampler": 0
+    },
+    {
+      "source": 8,
+      "sampler": 0
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

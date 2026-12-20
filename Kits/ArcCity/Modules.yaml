@@ -1,0 +1,15 @@
+Style: ArcCity
+Module: 4
+Storey: 3
+Modules:
+  - {Name: Living, File: Living.gltf, Size: [8, 3, 8], Triangles: 1432}
+  - {Name: Lobby, File: Lobby.gltf, Size: [4, 3, 4], Triangles: 1528}
+  - {Name: Loft, File: Loft.gltf, Size: [8, 6, 8], Triangles: 1528}
+  - {Name: Cascade, File: Cascade.gltf, Size: [16, 6, 8], Triangles: 2076}
+  - {Name: Gallery, File: Gallery.gltf, Size: [16, 9, 12], Triangles: 1720}
+  - {Name: Wave, File: Wave.gltf, Size: [16, 9, 12], Triangles: 2312}
+  - {Name: Spire, File: Spire.gltf, Size: [8, 15, 12], Triangles: 1816}
+  - {Name: Crown, File: Crown.gltf, Size: [20, 9, 12], Triangles: 2220}
+  - {Name: Deck, File: Deck.gltf, Size: [8, 0.24, 4], Triangles: 24}
+  - {Name: Pergola, File: Pergola.gltf, Size: [4, 3, 4], Triangles: 276}
+  - {Name: Terrace, File: Terrace.gltf, Size: [8, 1, 4], Triangles: 324}
