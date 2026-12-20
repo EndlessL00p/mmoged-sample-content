@@ -65,3 +65,21 @@ Assets:
     Licence: CC0-1.0
     Made: Blender 5.3.1 from Source/CleanCity/Build.py
     Uses: [Materials/Trim]
+  - Path: Kits/CleanCity/RoofDeck.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Concrete]
+  - Path: Kits/CleanCity/RoofEdge.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Concrete]
+  - Path: Kits/CleanCity/RoofCorner.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Trim]
