@@ -294,3 +294,27 @@ Assets:
     Licence: CC0-1.0
     Made: Blender 5.3.1 from Source/CleanCity/Build.py
     Uses: [Materials/Grass]
+  - Path: Nature/IslandTree01
+    Origin: Library
+    Name: Island Tree 01
+    Source: https://polyhaven.com/a/island_tree_01
+    Author: Rob Tuytel, Rico Cilliers
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 1599403 to 4807 triangles, scaled and grounded, converted maps to 2048 PNG. Rebuilt branches and masked foliage from scanned leaf atlas and canopy positions.
+  - Path: Nature/IslandTree02
+    Origin: Library
+    Name: Island Tree 02
+    Source: https://polyhaven.com/a/island_tree_02
+    Author: Rob Tuytel, Rico Cilliers
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 1072213 to 4806 triangles, scaled and grounded, converted maps to 2048 PNG. Rebuilt branches and masked foliage from scanned leaf atlas and canopy positions.
+  - Path: Nature/IslandTree03
+    Origin: Library
+    Name: Island Tree 03
+    Source: https://polyhaven.com/a/island_tree_03
+    Author: Rob Tuytel, Rico Cilliers
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 2085320 to 4808 triangles, scaled and grounded, converted maps to 2048 PNG. Rebuilt branches and masked foliage from scanned leaf atlas and canopy positions.
