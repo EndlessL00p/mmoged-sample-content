@@ -41,3 +41,27 @@ Assets:
     Author: OpenAI Codex
     Licence: CC0-1.0
     Made: Source/Materials.py with NumPy and Pillow
+  - Path: Kits/CleanCity/WallPlain.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel]
+  - Path: Kits/CleanCity/WallWindow.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Door.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Corner.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Trim]
