@@ -334,3 +334,27 @@ Assets:
     Licence: CC0-1.0
     Retrieved: 2026-12-20
     Changes: Blender 5.3.1 reduced 7590 to 1450 triangles, scaled and grounded, converted maps to 2048 PNG. Selected variant A, packed alpha.
+  - Path: Nature/Rock07
+    Origin: Library
+    Name: Rock 07
+    Source: https://polyhaven.com/a/rock_07
+    Author: Jenelle van Heerden
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 14844 to 1420 triangles, scaled and grounded, converted maps to 2048 PNG. Kept scan UVs.
+  - Path: Nature/Rock09
+    Origin: Library
+    Name: Rock 09
+    Source: https://polyhaven.com/a/rock_09
+    Author: Jenelle van Heerden
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 12416 to 1420 triangles, scaled and grounded, converted maps to 2048 PNG. Kept scan UVs.
+  - Path: Nature/MoonRock01
+    Origin: Library
+    Name: Moon Rock 01
+    Source: https://polyhaven.com/a/moon_rock_01
+    Author: Greg Zaal, Rico Cilliers, Jenelle van Heerden, Dario Barresi
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 9958 to 1420 triangles, scaled and grounded, converted maps to 2048 PNG. Kept scan UVs.
