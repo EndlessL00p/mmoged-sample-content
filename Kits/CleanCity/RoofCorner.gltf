@@ -35,6 +35,23 @@
           "index": 2
         }
       }
+    },
+    {
+      "name": "Panel",
+      "normalTexture": {
+        "index": 4
+      },
+      "occlusionTexture": {
+        "index": 5
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      }
     }
   ],
   "meshes": [
@@ -50,6 +67,16 @@
           },
           "indices": 4,
           "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7,
+            "TANGENT": 8
+          },
+          "indices": 9,
+          "material": 1
         }
       ]
     }
@@ -58,7 +85,7 @@
     {
       "bufferView": 0,
       "componentType": 5126,
-      "count": 27,
+      "count": 59,
       "max": [
         0.019999999552965164,
         1,
@@ -74,63 +101,133 @@
     {
       "bufferView": 1,
       "componentType": 5126,
-      "count": 27,
+      "count": 59,
       "type": "VEC3"
     },
     {
       "bufferView": 2,
       "componentType": 5126,
-      "count": 27,
+      "count": 59,
       "type": "VEC2"
     },
     {
       "bufferView": 3,
       "componentType": 5126,
-      "count": 27,
+      "count": 59,
       "type": "VEC4"
     },
     {
       "bufferView": 4,
       "componentType": 5123,
-      "count": 45,
+      "count": 105,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 8,
+      "max": [
+        0.019999999552965164,
+        1,
+        0.019999999552965164
+      ],
+      "min": [
+        -0.25999999046325684,
+        0,
+        -0.25999999046325684
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5123,
+      "count": 12,
       "type": "SCALAR"
     }
   ],
   "bufferViews": [
     {
       "buffer": 0,
-      "byteLength": 324,
+      "byteLength": 708,
       "byteOffset": 0,
       "target": 34962
     },
     {
       "buffer": 0,
-      "byteLength": 324,
-      "byteOffset": 324,
+      "byteLength": 708,
+      "byteOffset": 708,
       "target": 34962
     },
     {
       "buffer": 0,
-      "byteLength": 216,
-      "byteOffset": 648,
+      "byteLength": 472,
+      "byteOffset": 1416,
       "target": 34962
     },
     {
       "buffer": 0,
-      "byteLength": 432,
-      "byteOffset": 864,
+      "byteLength": 944,
+      "byteOffset": 1888,
       "target": 34962
     },
     {
       "buffer": 0,
-      "byteLength": 90,
-      "byteOffset": 1296,
+      "byteLength": 210,
+      "byteOffset": 2832,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 96,
+      "byteOffset": 3044,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 96,
+      "byteOffset": 3140,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 64,
+      "byteOffset": 3236,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 128,
+      "byteOffset": 3300,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 24,
+      "byteOffset": 3428,
       "target": 34963
     }
   ],
   "buffers": [
     {
-      "byteLength": 1388,
+      "byteLength": 3452,
       "uri": "RoofCorner.bin"
     }
   ],
@@ -143,6 +240,15 @@
     },
     {
       "uri": "../../Materials/Trim/Trim_orm.png"
+    },
+    {
+      "uri": "../../Materials/Panel/Panel_colour.png"
+    },
+    {
+      "uri": "../../Materials/Panel/Panel_n.png"
+    },
+    {
+      "uri": "../../Materials/Panel/Panel_orm.png"
     }
   ],
   "textures": [
@@ -156,6 +262,18 @@
     },
     {
       "source": 2,
+      "sampler": 0
+    },
+    {
+      "source": 3,
+      "sampler": 0
+    },
+    {
+      "source": 4,
+      "sampler": 0
+    },
+    {
+      "source": 5,
       "sampler": 0
     }
   ],

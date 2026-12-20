@@ -64,7 +64,7 @@ Assets:
     Author: OpenAI Codex
     Licence: CC0-1.0
     Made: Blender 5.3.1 from Source/CleanCity/Build.py
-    Uses: [Materials/Trim]
+    Uses: [Materials/Trim, Materials/Panel]
   - Path: Kits/CleanCity/RoofDeck.gltf
     Origin: Made
     Author: OpenAI Codex
@@ -82,7 +82,7 @@ Assets:
     Author: OpenAI Codex
     Licence: CC0-1.0
     Made: Blender 5.3.1 from Source/CleanCity/Build.py
-    Uses: [Materials/Trim]
+    Uses: [Materials/Trim, Materials/Panel]
   - Path: Source/CleanCity/Previews
     Origin: Made
     Author: OpenAI Codex

@@ -25,9 +25,9 @@ gradient.inputs[1].default_value = -.65
 gradient.inputs[2].default_value = .35
 links.new(split.outputs['Z'],gradient.inputs[0])
 sky = nodes.new('ShaderNodeValToRGB')
-sky.color_ramp.elements[0].color = (1.35,1.7,2.1,1)
+sky.color_ramp.elements[0].color = (.78,1.02,1.32,1)
 sky.color_ramp.elements[1].color = (.18,.22,.26,1)
-sky.color_ramp.elements.new(.59).color = (.86,1.03,1.12,1)
+sky.color_ramp.elements.new(.59).color = (.54,.65,.71,1)
 links.new(gradient.outputs[0],sky.inputs[0])
 mix = nodes.new('ShaderNodeMixRGB')
 links.new(nodes.new('ShaderNodeLightPath').outputs['Is Camera Ray'],mix.inputs[0])
@@ -35,14 +35,14 @@ links.new(sky.outputs[0],mix.inputs[1])
 mix.inputs[2].default_value = (.084,.113,.15,1)
 links.new(mix.outputs[0],nodes['Background'].inputs[0])
 bpy.ops.object.light_add(type='SUN', rotation=(.62,-.48,-.23))
-bpy.context.object.data.energy = 3
+bpy.context.object.data.energy = 5
 bpy.context.object.data.angle = .12
 bpy.ops.object.camera_add()
 cam = scene.camera = bpy.context.object
 cam.data.type = 'ORTHO'
 
 
-def render(name,target,view,size,width=480):
+def render(name,target,view,size,width=800):
     cam.location = Vector(target)+Vector(view).normalized()*45
     cam.rotation_euler = (-Vector(view)).to_track_quat('-Z','Y').to_euler()
     cam.data.ortho_scale = size
@@ -73,21 +73,39 @@ def place(name,x,y,z,turn=0):
     obj.rotation_euler.z = turn*pi/2
 
 
-for side in range(4):
-    for i in range(5 if side%2 == 0 else 3):
-        x,y = [(4*i-8,-6),(10,4*i-4),(8-4*i,6),(-10,4-4*i)][side]
-        for level in range(3):
-            name = 'WallWindow'
-            if level == 0 and side == 0:
-                name = ['WallWindow','WallPlain','Door','WallPlain','WallWindow'][i]
-            place(name,x,y,level*3,side)
-        place('RoofEdge',x,y,9,side)
-    x,y = [(10,-6),(10,6),(-10,6),(-10,-6)][side]
-    for level in range(3):
-        place('Corner',x,y,level*3,side)
-    place('RoofCorner',x,y,9,side)
-for x in range(-8,9,4):
-    for y in range(-4,5,4):
-        place('RoofDeck',x,y,9)
+def tier(width,depth,levels,base,entrance=False):
+    # Keep each setback on full deck modules.
+    for side in range(4):
+        for i in range(width if side%2 == 0 else depth):
+            a,b = 2*width,2*depth
+            x,y = [(4*i+2-a,-b),(a,4*i+2-b),(a-4*i-2,b),(-a,b-4*i-2)][side]
+            for level in range(levels):
+                name = 'WallWindow'
+                if entrance and level == 0 and side == 0:
+                    if i == width//2:
+                        name = 'Door'
+                    elif abs(i-width//2) == 1:
+                        name = 'WallPlain'
+                place(name,x,y,base+level*3,side)
+            place('RoofEdge',x,y,base+levels*3,side)
+        x,y = [(a,-b),(a,b),(-a,b),(-a,-b)][side]
+        for level in range(levels):
+            place('Corner',x,y,base+level*3,side)
+        place('RoofCorner',x,y,base+levels*3,side)
+    for x in range(2-a,a,4):
+        for y in range(2-b,b,4):
+            place('RoofDeck',x,y,base+levels*3)
+
+
 bpy.ops.mesh.primitive_plane_add(size=200,location=(0,0,-.005))
-render('Office',(0,0,4.6),(.59,-1,.42),29,1100)
+ground = bpy.context.object
+tier(5,3,3,0,True)
+render('Office',(0,0,4.6),(.59,-1,.42),29,1500)
+render('Entrance',(0,-6,1.77),(-.44,-1,.18),7.2,1100)
+for obj in list(scene.objects):
+    if obj.type == 'MESH' and obj != ground:
+        bpy.data.objects.remove(obj,do_unlink=True)
+tier(9,7,1,0,True)
+tier(7,5,2,3)
+tier(5,3,3,9)
+render('Terraces',(0,0,8),(.52,-1,.32),50,1600)

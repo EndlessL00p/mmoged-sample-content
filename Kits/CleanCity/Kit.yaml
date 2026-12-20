@@ -3,12 +3,12 @@ Module: 4.0
 Storey: 3.0
 Pieces:
   - {Name: WallPlain, File: WallPlain.gltf, Kind: Wall, Triangles: 10, Vertices: 20, Bounds: [-2.0, 0.0, -0.02, 2.0, 3.0, -0.0], Materials: [Panel]}
-  - {Name: WallWindow, File: WallWindow.gltf, Kind: Wall, Triangles: 210, Vertices: 360, Bounds: [-2.0, 0.0, -0.17, 2.0, 3.0, -0.0], Materials: [Panel, Trim, Glass]}
-  - {Name: Door, File: Door.gltf, Kind: Wall, Triangles: 316, Vertices: 616, Bounds: [-2.0, 0.0, -0.17, 2.0, 3.0, 1.11], Materials: [Panel, Trim, Glass]}
-  - {Name: Corner, File: Corner.gltf, Kind: Corner, Triangles: 10, Vertices: 20, Bounds: [-0.3, 0.0, -0.3, 0.02, 3.0, 0.02], Materials: [Trim]}
+  - {Name: WallWindow, File: WallWindow.gltf, Kind: Wall, Triangles: 274, Vertices: 542, Bounds: [-2.0, 0.0, -0.26, 2.0, 3.0, 0.1], Materials: [Panel, Trim, Glass]}
+  - {Name: Door, File: Door.gltf, Kind: Wall, Triangles: 444, Vertices: 906, Bounds: [-2.0, 0.0, -0.26, 2.0, 3.0, 1.3], Materials: [Panel, Trim, Glass]}
+  - {Name: Corner, File: Corner.gltf, Kind: Corner, Triangles: 26, Vertices: 52, Bounds: [-0.3, 0.0, -0.3, 0.02, 3.0, 0.02], Materials: [Trim, Panel]}
   - {Name: RoofDeck, File: RoofDeck.gltf, Kind: RoofDeck, Triangles: 2, Vertices: 4, Bounds: [-2.0, 0.0, -2.0, 2.0, 0.0, 2.0], Materials: [Concrete]}
-  - {Name: RoofEdge, File: RoofEdge.gltf, Kind: RoofEdge, Triangles: 10, Vertices: 20, Bounds: [-2.0, 0.0, -0.3, 2.0, 1.0, -0.0], Materials: [Panel, Trim, Concrete]}
-  - {Name: RoofCorner, File: RoofCorner.gltf, Kind: RoofCorner, Triangles: 15, Vertices: 27, Bounds: [-0.3, 0.0, -0.3, 0.02, 1.0, 0.02], Materials: [Trim]}
+  - {Name: RoofEdge, File: RoofEdge.gltf, Kind: RoofEdge, Triangles: 16, Vertices: 32, Bounds: [-2.0, 0.0, -0.3, 2.0, 1.0, -0.0], Materials: [Panel, Trim, Concrete]}
+  - {Name: RoofCorner, File: RoofCorner.gltf, Kind: RoofCorner, Triangles: 39, Vertices: 67, Bounds: [-0.3, 0.0, -0.3, 0.02, 1.0, 0.02], Materials: [Trim, Panel]}
 Materials:
   - {Name: Panel, Textures: Materials/Panel, Tinted: true}
   - {Name: Trim, Textures: Materials/Trim, Tinted: true}
