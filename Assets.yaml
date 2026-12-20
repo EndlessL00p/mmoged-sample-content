@@ -358,3 +358,48 @@ Assets:
     Licence: CC0-1.0
     Retrieved: 2026-12-20
     Changes: Blender 5.3.1 reduced 9958 to 1420 triangles, scaled and grounded, converted maps to 2048 PNG. Kept scan UVs.
+  - Path: Source/Nature/Previews
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Preview.py and Source/Nature/Landscape.py
+    Uses:
+      - Kits/CleanCity/AirHandler.gltf
+      - Kits/CleanCity/Antenna.gltf
+      - Kits/CleanCity/Balcony.gltf
+      - Kits/CleanCity/Bench.gltf
+      - Kits/CleanCity/Bollard.gltf
+      - Kits/CleanCity/Corner.gltf
+      - Kits/CleanCity/CurtainWall.gltf
+      - Kits/CleanCity/CurtainWallSpandrel.gltf
+      - Kits/CleanCity/Door.gltf
+      - Kits/CleanCity/Garage.gltf
+      - Kits/CleanCity/Grass.gltf
+      - Kits/CleanCity/Lamp.gltf
+      - Kits/CleanCity/Louvre.gltf
+      - Kits/CleanCity/Paving.gltf
+      - Kits/CleanCity/Planter.gltf
+      - Kits/CleanCity/Road.gltf
+      - Kits/CleanCity/RoofCorner.gltf
+      - Kits/CleanCity/RoofDeck.gltf
+      - Kits/CleanCity/RoofEdge.gltf
+      - Kits/CleanCity/Shopfront.gltf
+      - Kits/CleanCity/ShopfrontRecessed.gltf
+      - Kits/CleanCity/Skylight.gltf
+      - Kits/CleanCity/SolarPanel.gltf
+      - Kits/CleanCity/Vent.gltf
+      - Kits/CleanCity/WallPlain.gltf
+      - Kits/CleanCity/WallSeam.gltf
+      - Kits/CleanCity/WallWindow.gltf
+      - Kits/CleanCity/WallWindowTall.gltf
+      - Kits/CleanCity/WallWindowWide.gltf
+      - Kits/CleanCity/WaterTank.gltf
+      - Kits/CleanCity/YardPaving.gltf
+      - Nature/IslandTree01
+      - Nature/IslandTree02
+      - Nature/IslandTree03
+      - Nature/MoonRock01
+      - Nature/Rock07
+      - Nature/Rock09
+      - Nature/Shrub01
+      - Nature/Shrub02

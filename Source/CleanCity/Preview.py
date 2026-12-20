@@ -6,7 +6,8 @@ from math import pi
 from pathlib import Path
 
 src = Path(__file__).resolve().parent
-out = src / 'Previews'
+landscape = 'landscape' in sys.argv
+out = (src.parent / 'Nature' if landscape else src) / 'Previews'
 out.mkdir(exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
@@ -228,6 +229,18 @@ for x in range(-68,69,8):
     place('YardPaving',x,-24,0)
     for dx in (-2,2):
         place('Bench' if dx == 2 else 'Planter',x+dx,-15,0,2)
+if landscape:
+    sys.path.insert(0,str(src.parent / 'Nature'))
+    sys.dont_write_bytecode = True
+    from Landscape import plant
+    scene.cycles.transparent_max_bounces = 32
+    for path in sorted((src.parents[1]/'Nature').glob('*/*.gltf')):
+        bpy.ops.import_scene.gltf(filepath=str(path))
+        obj, = bpy.context.selected_objects
+        pieces[path.stem] = obj.data
+        bpy.data.objects.remove(obj,do_unlink=True)
+    plant(place)
+
 cam.data.type = 'PERSP'
 cam.data.lens = 34
 mix.inputs[2].default_value = (.56,.73,.91,1)
@@ -237,3 +250,22 @@ scene.render.resolution_x = 1800
 scene.render.resolution_y = 1050
 scene.render.filepath = str(out / 'District.png')
 bpy.ops.render.render(write_still=True)
+
+if landscape:
+    cam.location = (42,-68,36)
+    cam.rotation_euler = (Vector((-8,0,7))-cam.location).to_track_quat('-Z','Y').to_euler()
+    cam.data.lens = 35
+    scene.render.filepath = str(out / 'Park.png')
+    bpy.ops.render.render(write_still=True)
+    cam.location = (16,-10,4.2)
+    cam.rotation_euler = (Vector((-13,-6,4.1))-cam.location).to_track_quat('-Z','Y').to_euler()
+    cam.data.lens = 30
+    scene.render.filepath = str(out / 'Promenade.png')
+    bpy.ops.render.render(write_still=True)
+    clear()
+    cam.data.type = 'ORTHO'
+    for name in sorted(p.stem for p in (src.parents[1]/'Nature').glob('*/*.gltf')):
+        obj = place(name,0,0,0)
+        centre = sum(map(Vector,obj.bound_box),Vector())/8
+        render(name,centre,(.45,-1,.27),max(obj.dimensions)*1.58,640)
+        clear()
