@@ -26,3 +26,8 @@ Assets:
     Author: OpenAI Codex
     Licence: CC0-1.0
     Made: Source/Materials.py with NumPy and Pillow
+  - Path: Materials/Trim
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
