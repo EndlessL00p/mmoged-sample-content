@@ -403,3 +403,23 @@ Assets:
       - Nature/Rock09
       - Nature/Shrub01
       - Nature/Shrub02
+  - Path: Materials/Bronze
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/ArcCity/Surfaces.py with NumPy and Pillow
+  - Path: Materials/Cedar
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/ArcCity/Surfaces.py with NumPy and Pillow
+  - Path: Materials/Panorama
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/ArcCity/Surfaces.py with NumPy and Pillow
+  - Path: Materials/Porcelain
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/ArcCity/Surfaces.py with NumPy and Pillow
