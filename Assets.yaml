@@ -119,3 +119,63 @@ Assets:
     Author: OpenAI Codex
     Licence: CC0-1.0
     Made: Source/Materials.py with NumPy and Pillow
+  - Path: Kits/CleanCity/WallSeam.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim]
+  - Path: Kits/CleanCity/WallWindowWide.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/WallWindowTall.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/CurtainWall.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/CurtainWallSpandrel.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Balcony.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Louvre.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim]
+  - Path: Kits/CleanCity/Shopfront.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/ShopfrontRecessed.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Garage.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim]
