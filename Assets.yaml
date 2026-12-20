@@ -215,3 +215,51 @@ Assets:
     Licence: CC0-1.0
     Made: Blender 5.3.1 from Source/CleanCity/Build.py
     Uses: [Materials/Metal, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Lamp.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Trim, Materials/Metal, Materials/Lens]
+  - Path: Kits/CleanCity/Bench.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Metal, Materials/Trim]
+  - Path: Kits/CleanCity/Bollard.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Metal, Materials/Trim]
+  - Path: Kits/CleanCity/Planter.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Metal, Materials/Concrete, Materials/Grass]
+  - Path: Kits/CleanCity/Road.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Asphalt]
+  - Path: Kits/CleanCity/Paving.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Paving]
+  - Path: Kits/CleanCity/YardPaving.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/YardPaving]
+  - Path: Kits/CleanCity/Grass.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Grass]

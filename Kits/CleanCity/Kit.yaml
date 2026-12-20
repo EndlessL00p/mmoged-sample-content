@@ -9,11 +9,41 @@ Pieces:
   - {Name: RoofDeck, File: RoofDeck.gltf, Kind: RoofDeck, Triangles: 2, Vertices: 4, Bounds: [-2.0, 0.0, -2.0, 2.0, 0.0, 2.0], Materials: [Concrete]}
   - {Name: RoofEdge, File: RoofEdge.gltf, Kind: RoofEdge, Triangles: 16, Vertices: 32, Bounds: [-2.0, 0.0, -0.3, 2.0, 1.0, -0.0], Materials: [Panel, Trim, Concrete]}
   - {Name: RoofCorner, File: RoofCorner.gltf, Kind: RoofCorner, Triangles: 39, Vertices: 67, Bounds: [-0.3, 0.0, -0.3, 0.02, 1.0, 0.02], Materials: [Trim, Panel]}
+  - {Name: WallSeam, File: WallSeam.gltf, Kind: Wall, Triangles: 64, Vertices: 112, Bounds: [-2.0, 0.0, -0.04, 2.0, 3.0, -0.0], Materials: [Panel, Trim]}
+  - {Name: WallWindowWide, File: WallWindowWide.gltf, Kind: Wall, Triangles: 162, Vertices: 304, Bounds: [-2.0, 0.0, -0.18, 2.0, 3.0, 0.09], Materials: [Panel, Trim, Glass]}
+  - {Name: WallWindowTall, File: WallWindowTall.gltf, Kind: Wall, Triangles: 268, Vertices: 488, Bounds: [-2.0, 0.0, -0.2, 2.0, 3.0, 0.09], Materials: [Panel, Trim, Glass]}
+  - {Name: CurtainWall, File: CurtainWall.gltf, Kind: Wall, Triangles: 150, Vertices: 284, Bounds: [-2.0, 0.0, -0.09, 2.0, 3.0, 0.09], Materials: [Panel, Trim, Glass]}
+  - {Name: CurtainWallSpandrel, File: CurtainWallSpandrel.gltf, Kind: Wall, Triangles: 190, Vertices: 384, Bounds: [-2.0, 0.0, -0.12, 2.0, 3.0, 0.095], Materials: [Panel, Trim, Glass]}
+  - {Name: Balcony, File: Balcony.gltf, Kind: Wall, Triangles: 526, Vertices: 988, Bounds: [-2.0, 0.0, -0.22, 2.0, 3.0, 1.18], Materials: [Panel, Trim, Glass]}
+  - {Name: Louvre, File: Louvre.gltf, Kind: Wall, Triangles: 390, Vertices: 732, Bounds: [-2.0, 0.0, -0.2, 2.0, 3.0, 0.09], Materials: [Panel, Trim]}
+  - {Name: Shopfront, File: Shopfront.gltf, Kind: Wall, Triangles: 310, Vertices: 584, Bounds: [-2.0, 0.0, -0.12, 2.0, 3.0, 1.44], Materials: [Panel, Trim, Glass]}
+  - {Name: ShopfrontRecessed, File: ShopfrontRecessed.gltf, Kind: Wall, Triangles: 310, Vertices: 574, Bounds: [-2.0, 0.0, -0.3, 2.0, 3.0, 0.45], Materials: [Panel, Trim, Glass]}
+  - {Name: Garage, File: Garage.gltf, Kind: Wall, Triangles: 430, Vertices: 800, Bounds: [-2.0, 0.0, -0.21, 2.0, 3.0, 0.09], Materials: [Panel, Trim]}
+  - {Name: Vent, File: Vent.gltf, Kind: RoofProp, Triangles: 224, Vertices: 384, Bounds: [-0.74, 0.0, -0.74, 0.74, 1.0, 0.74], Materials: [Trim, Metal]}
+  - {Name: AirHandler, File: AirHandler.gltf, Kind: RoofProp, Triangles: 388, Vertices: 696, Bounds: [-1.34, 0.0, -0.85, 1.34, 1.48, 0.86], Materials: [Trim, Metal]}
+  - {Name: SolarPanel, File: SolarPanel.gltf, Kind: RoofProp, Triangles: 172, Vertices: 336, Bounds: [-1.41, 0.0, -0.96, 1.41, 1.0808, 0.96], Materials: [Metal, Trim, Glass]}
+  - {Name: Antenna, File: Antenna.gltf, Kind: RoofProp, Triangles: 232, Vertices: 424, Bounds: [-0.95, 0.0, -0.53, 0.95, 2.49, 0.53], Materials: [Trim, Metal]}
+  - {Name: WaterTank, File: WaterTank.gltf, Kind: RoofProp, Triangles: 484, Vertices: 768, Bounds: [-1.02, 0.0, -1.02, 1.02, 2.225, 1.02], Materials: [Trim, Metal]}
+  - {Name: Skylight, File: Skylight.gltf, Kind: RoofProp, Triangles: 112, Vertices: 192, Bounds: [-1.46, 0.0, -1.18, 1.46, 0.915, 1.18], Materials: [Metal, Trim, Glass]}
+  - {Name: Road, File: Road.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-4.0, 0.0, -4.0, 4.0, 0.0, 4.0], Materials: [Asphalt], Span: [2, 2]}
+  - {Name: Grass, File: Grass.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-4.0, 0.0, -4.0, 4.0, 0.0, 4.0], Materials: [Grass], Span: [2, 2]}
+  - {Name: Paving, File: Paving.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-2.0, 0.0, -2.0, 2.0, 0.0, 2.0], Materials: [Paving], Span: [1, 1]}
+  - {Name: YardPaving, File: YardPaving.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-4.0, 0.0, -4.0, 4.0, 0.0, 4.0], Materials: [YardPaving], Span: [2, 2]}
+  - {Name: Lamp, File: Lamp.gltf, Kind: Street, Triangles: 144, Vertices: 240, Bounds: [-0.25, 0.0, -0.25, 0.25, 6.0, 1.5], Materials: [Trim, Metal, Lens], LightAt: [0.0, 5.75, 1.16]}
+  - {Name: Bench, File: Bench.gltf, Kind: Street, Triangles: 248, Vertices: 440, Bounds: [-1.19, 0.0, -0.325, 1.19, 0.935, 0.365], Materials: [Metal, Trim]}
+  - {Name: Planter, File: Planter.gltf, Kind: Street, Triangles: 112, Vertices: 196, Bounds: [-1.03, 0.0, -0.48, 1.03, 0.825, 0.48], Materials: [Metal, Concrete, Grass]}
+  - {Name: Bollard, File: Bollard.gltf, Kind: Street, Triangles: 132, Vertices: 220, Bounds: [-0.195, 0.0, -0.195, 0.195, 0.92, 0.195], Materials: [Metal, Trim]}
 Materials:
   - {Name: Panel, Textures: Materials/Panel, Tinted: true}
   - {Name: Trim, Textures: Materials/Trim, Tinted: true}
   - {Name: Glass, Textures: Materials/Glass}
   - {Name: Concrete, Textures: Materials/Concrete}
+  - {Name: Metal, Textures: Materials/Metal}
+  - {Name: Lens, Textures: Materials/Lens}
+  - {Name: Asphalt, Textures: Materials/Asphalt}
+  - {Name: Paving, Textures: Materials/Paving}
+  - {Name: YardPaving, Textures: Materials/YardPaving}
+  - {Name: Grass, Textures: Materials/Grass}
 Palettes:
   - {Name: White, Panel: [0.90, 0.90, 0.88], Trim: [0.55, 0.57, 0.60]}
   - {Name: Graphite, Panel: [0.18, 0.21, 0.25], Trim: [0.66, 0.72, 0.78]}
