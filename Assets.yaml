@@ -83,3 +83,9 @@ Assets:
     Licence: CC0-1.0
     Made: Blender 5.3.1 from Source/CleanCity/Build.py
     Uses: [Materials/Trim]
+  - Path: Source/CleanCity/Previews
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Preview.py
+    Uses: [Kits/CleanCity/Corner.gltf, Kits/CleanCity/Door.gltf, Kits/CleanCity/RoofCorner.gltf, Kits/CleanCity/RoofDeck.gltf, Kits/CleanCity/RoofEdge.gltf, Kits/CleanCity/WallPlain.gltf, Kits/CleanCity/WallWindow.gltf]
