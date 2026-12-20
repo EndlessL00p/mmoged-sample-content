@@ -318,3 +318,19 @@ Assets:
     Licence: CC0-1.0
     Retrieved: 2026-12-20
     Changes: Blender 5.3.1 reduced 2085320 to 4808 triangles, scaled and grounded, converted maps to 2048 PNG. Rebuilt branches and masked foliage from scanned leaf atlas and canopy positions.
+  - Path: Nature/Shrub01
+    Origin: Library
+    Name: Shrub 01
+    Source: https://polyhaven.com/a/shrub_01
+    Author: Rico Cilliers
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 156012 to 1449 triangles, scaled and grounded, converted maps to 2048 PNG. Selected rightmost specimen, packed alpha.
+  - Path: Nature/Shrub02
+    Origin: Library
+    Name: Shrub 02
+    Source: https://polyhaven.com/a/shrub_02
+    Author: Rico Cilliers
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 7590 to 1450 triangles, scaled and grounded, converted maps to 2048 PNG. Selected variant A, packed alpha.

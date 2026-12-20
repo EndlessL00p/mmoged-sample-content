@@ -1,0 +1,171 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.3.43",
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "Shrub02"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Shrub02",
+      "normalTexture": {
+        "index": 1
+      },
+      "occlusionTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "doubleSided": true
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Shrub02",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "TANGENT": 3
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1775,
+      "max": [
+        0.49499398469924927,
+        1.2799999713897705,
+        0.6171156764030457
+      ],
+      "min": [
+        -0.49499398469924927,
+        0,
+        -0.6171156764030457
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1775,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1775,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1775,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 4350,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 21300,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 21300,
+      "byteOffset": 21300,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 14200,
+      "byteOffset": 42600,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 28400,
+      "byteOffset": 56800,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 8700,
+      "byteOffset": 85200,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 93900,
+      "uri": "Shrub02.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "Shrub02_colour.png"
+    },
+    {
+      "uri": "Shrub02_n.png"
+    },
+    {
+      "uri": "Shrub02_orm.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}
