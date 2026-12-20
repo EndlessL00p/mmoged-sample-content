@@ -86,6 +86,15 @@ def finish(name, colour, rough, metal, noise):
             plate(0,y,2047,14,0,seam)
             plate(0,y+15,2047,12,0,bronze)
 
+    elif name in ('Paving','YardPaving'):
+        w,h = (256,256) if name == 'Paving' else (256,128)
+        for row in range(2048//h):
+            for col in range(-1,8):
+                x = col*w + (row%2)*((w//2) if h < w else 0)
+                shade = (col%8*11 + row*7)%13
+                tile = tuple(v+shade for v in colour)
+                plate(x,row*h-512,w-1,h-1,0,seam)
+                plate(x+1,row*h-511,w-3,h-3,3,(tile,(250,rough,0),138))
     rgb = np.asarray(paint,dtype='f') + noise[...,None]
     response = np.asarray(masks,dtype='f').copy()
     response[:,:,1] += noise
@@ -100,6 +109,12 @@ for name, colour, rough, metal, grain in [
     ("Trim", (99, 117, 129), 82, 235, 4),
     ("Glass", (21, 66, 81), 23, 90, 0),
     ("Concrete", (80, 84, 86), 196, 0, 7),
+    ("Metal", (119,139,148), 96, 205, 3),
+    ("Lens", (210,241,255), 42, 0, 0),
+    ("Asphalt", (56,62,67), 208, 0, 10),
+    ("Paving", (165,172,171), 184, 0, 5),
+    ("YardPaving", (161,140,119), 186, 0, 6),
+    ("Grass", (88,120,59), 216, 0, 19),
 ]:
     folder = ROOT / "Materials" / name
     folder.mkdir(exist_ok=True)
@@ -110,7 +125,7 @@ for name, colour, rough, metal, grain in [
     noise = rng.normal(size=(SIZE, SIZE)).astype('f')
     if name == "Trim":
         noise = sum(np.roll(noise, i, axis=1) for i in range(16)) / 4
-    if name == "Concrete":
+    if name in ("Concrete","Grass","Asphalt"):
         for scale in (8, 64, 256):
             grid = rng.normal(size=(scale, scale)).astype('f')
             pad = SIZE // scale
@@ -118,6 +133,8 @@ for name, colour, rough, metal, grain in [
                 (SIZE + 2*pad,) * 2, Image.Resampling.BICUBIC))[pad:-pad, pad:-pad] * .52
     noise *= grain
     rgb, response, noise = finish(name, colour, rough, metal, noise)
+    if name == "Lens":
+        save("e", rgb)
     save("colour", rgb)
     save("orm", response)
     dx, dy = [(np.roll(noise, 1, axis=i) - np.roll(noise, -1, axis=i)) * .45
