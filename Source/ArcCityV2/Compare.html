@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ArcCity · Architectural studies</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#151b1e;color:#f4f3ef;font:16px/1.5 system-ui}
+main{width:min(94%,1450px);margin:2vh auto}
+header,nav,footer{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+h1{font-size:1.4rem;letter-spacing:-.04em}
+h1 span,small{color:#aec4be;font-weight:400}
+button,a{cursor:pointer;color:inherit;background:none;font:inherit;border:1px solid #435054;padding:.34rem .82rem;border-radius:2rem;text-decoration:none}
+button[aria-pressed=true]{color:#172021;background:#bcead6}
+button:hover,a:hover{border-color:#bcead6}
+figure{position:relative;margin:1rem auto;width:min(100%,calc(73vh * var(--r)));aspect-ratio:var(--r);--cut:45%;background:#263237}
+img,input{position:absolute;inset:0;width:100%;height:100%;margin:0}
+#old{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+input{opacity:0;cursor:ew-resize}
+figure:focus-within{outline:2px solid #bcead6}
+b{position:absolute;left:var(--cut);height:100%;border-left:2px solid white;pointer-events:none}
+b:after{content:"↔";position:absolute;top:50%;transform:translate(-52%,-50%);font:22px system-ui;background:#132323;color:white;padding:4px 9px;border:2px solid white;border-radius:50%}
+em{position:absolute;top:12px;left:12px;background:#152121df;padding:4px 10px;font:600 12px system-ui;letter-spacing:.08em}
+em+em{left:auto;right:12px}
+p{max-width:62ch;margin:0}
+footer{padding:1rem 0;border-top:1px solid #435054}
+</style>
+<main>
+<header><h1>ArcCity <span> / Architectural studies</span></h1><nav aria-label="Select view"></nav></header>
+<figure style="--r:1.68">
+<img id="new" alt="Revised design"><img id="old" alt="Original design">
+<em>V1</em><em>V2</em><b></b>
+<input type="range" min="0" max="100" value="45" aria-label="Reveal V1 from the left">
+</figure>
+<footer><p aria-live="polite"></p><nav><a id="before">Open V1</a><a id="after">Open V2</a></nav></footer>
+<small>Drag the divider or use the arrow keys. Both renders share a camera and lighting setup.</small>
+</main>
+<script>
+const views = [
+['House','House',1512/900,'The canopy dips from the upper lounge to the pergola. The entrance sits behind the living room.'],
+['Residence','Six-storey residence',1520/1024,'The V1 baseline uses existing Gallery modules assembled for this comparison. V2 connects the apartments to planted balconies and a shared garden.'],
+['Tower','Tower',1100/1500,'Continuous piers frame the tower. Four garden levels interrupt the glazing below the curved observation lounge.'],
+['Street','Street view',1160/1624,'A double-height entrance and covered forecourt replace the house-sized lobby.']
+];
+const el=s=>document.querySelector(s), range=el('input');
+range.oninput=()=>el('figure').style.setProperty('--cut',range.value+'%');
+for(const [key,title,ratio,description] of views){
+ const button=document.createElement('button');
+ button.textContent=title;
+ button.onclick=()=>{
+  document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===button));
+  el('figure').style.setProperty('--r',ratio);
+  el('#old').src=el('#before').href='Previews/'+key+'Before.png';
+  el('#new').src=el('#after').href='Previews/'+key+'After.png';
+  el('p').textContent=description;
+ };
+ el('nav').append(button);
+}
+el('button').click();
+</script>
+</html>
