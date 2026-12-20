@@ -171,22 +171,23 @@ def reset():
     grounds()
 
 
-reset()
-house()
-shot('House',(12,-38,9),(0,-1,2.5),48,1512,900)
-reset()
-house(upper=True)
-shot('Duplex',(-16,-38,12),(0,-1,3.7),48,1512,900)
-reset()
-tower()
-# Low-rise context gives the tower a human scale.
-for x in (-44,44):
-    for y in (-8,12,32):
-        put('Gallery',x,y)
-        put('Cascade',x,y,9)
-for x in range(-72,89,16):
-    for i in range(2+abs(x//16)%3):
-        put('Gallery',x,65,i*9)
-    put('Cascade',x,65,(i+1)*9)
-shot('Tower',(59,-115,53),(0,0,39),46,1100,1500)
-shot('Skyline',(-26,-67,6),(0,0,35),32,1160,1624)
+if __name__ == '__main__':
+    reset()
+    house()
+    shot('House',(12,-38,9),(0,-1,2.5),48,1512,900)
+    reset()
+    house(upper=True)
+    shot('Duplex',(-16,-38,12),(0,-1,3.7),48,1512,900)
+    reset()
+    tower()
+    # Low-rise context gives the tower a human scale.
+    for x in (-44,44):
+        for y in (-8,12,32):
+            put('Gallery',x,y)
+            put('Cascade',x,y,9)
+    for x in range(-72,89,16):
+        for i in range(2+abs(x//16)%3):
+            put('Gallery',x,65,i*9)
+        put('Cascade',x,65,(i+1)*9)
+    shot('Tower',(59,-115,53),(0,0,39),46,1100,1500)
+    shot('Skyline',(-26,-67,6),(0,0,35),32,1160,1624)
