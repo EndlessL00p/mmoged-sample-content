@@ -518,3 +518,30 @@ Assets:
       - Materials/Porcelain
       - Materials/Bronze
       - Materials/Panorama
+  - Path: Source/ArcCity/Previews
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/ArcCity/Preview.py
+    Uses:
+      - Kits/ArcCity/Cascade.gltf
+      - Kits/ArcCity/Crown.gltf
+      - Kits/ArcCity/Deck.gltf
+      - Kits/ArcCity/Gallery.gltf
+      - Kits/ArcCity/Living.gltf
+      - Kits/ArcCity/Lobby.gltf
+      - Kits/ArcCity/Loft.gltf
+      - Kits/ArcCity/Pergola.gltf
+      - Kits/ArcCity/Spire.gltf
+      - Kits/ArcCity/Terrace.gltf
+      - Kits/ArcCity/Wave.gltf
+      - Kits/CleanCity/Paving.gltf
+      - Kits/CleanCity/Grass.gltf
+      - Kits/CleanCity/SolarPanel.gltf
+      - Kits/CleanCity/Planter.gltf
+      - Kits/CleanCity/Bench.gltf
+      - Kits/CleanCity/Road.gltf
+      - Nature/IslandTree01
+      - Nature/IslandTree02
+      - Nature/Shrub02
+      - Nature/Rock09
