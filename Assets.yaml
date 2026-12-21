@@ -20,4 +20,452 @@
 #     Made: Blender 5.0, from Source/CleanCity/Walls.blend
 #     Uses: [Materials/ConcretePanels]      # the assets here it is built from
 
-Assets: []
+Assets:
+  - Path: Materials/Panel
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
+  - Path: Materials/Trim
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
+  - Path: Materials/Concrete
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
+  - Path: Materials/Glass
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
+  - Path: Kits/CleanCity/WallPlain.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel]
+  - Path: Kits/CleanCity/WallWindow.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Door.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Corner.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Trim, Materials/Panel]
+  - Path: Kits/CleanCity/RoofDeck.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Concrete]
+  - Path: Kits/CleanCity/RoofEdge.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Concrete]
+  - Path: Kits/CleanCity/RoofCorner.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Trim, Materials/Panel]
+  - Path: Source/CleanCity/Previews
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Preview.py
+    Uses:
+      - Kits/CleanCity/AirHandler.gltf
+      - Kits/CleanCity/Antenna.gltf
+      - Kits/CleanCity/Balcony.gltf
+      - Kits/CleanCity/Bench.gltf
+      - Kits/CleanCity/Bollard.gltf
+      - Kits/CleanCity/Corner.gltf
+      - Kits/CleanCity/CurtainWall.gltf
+      - Kits/CleanCity/CurtainWallSpandrel.gltf
+      - Kits/CleanCity/Door.gltf
+      - Kits/CleanCity/Garage.gltf
+      - Kits/CleanCity/Grass.gltf
+      - Kits/CleanCity/Lamp.gltf
+      - Kits/CleanCity/Louvre.gltf
+      - Kits/CleanCity/Paving.gltf
+      - Kits/CleanCity/Planter.gltf
+      - Kits/CleanCity/Road.gltf
+      - Kits/CleanCity/RoofCorner.gltf
+      - Kits/CleanCity/RoofDeck.gltf
+      - Kits/CleanCity/RoofEdge.gltf
+      - Kits/CleanCity/Shopfront.gltf
+      - Kits/CleanCity/ShopfrontRecessed.gltf
+      - Kits/CleanCity/Skylight.gltf
+      - Kits/CleanCity/SolarPanel.gltf
+      - Kits/CleanCity/Vent.gltf
+      - Kits/CleanCity/WallPlain.gltf
+      - Kits/CleanCity/WallSeam.gltf
+      - Kits/CleanCity/WallWindow.gltf
+      - Kits/CleanCity/WallWindowTall.gltf
+      - Kits/CleanCity/WallWindowWide.gltf
+      - Kits/CleanCity/WaterTank.gltf
+      - Kits/CleanCity/YardPaving.gltf
+  - Path: Materials/Asphalt
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
+  - Path: Materials/Grass
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
+  - Path: Materials/Paving
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
+  - Path: Materials/YardPaving
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
+  - Path: Materials/Metal
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
+  - Path: Materials/Lens
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Materials.py with NumPy and Pillow
+  - Path: Kits/CleanCity/WallSeam.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim]
+  - Path: Kits/CleanCity/WallWindowWide.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/WallWindowTall.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/CurtainWall.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/CurtainWallSpandrel.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Balcony.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Louvre.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim]
+  - Path: Kits/CleanCity/Shopfront.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/ShopfrontRecessed.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Garage.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Panel, Materials/Trim]
+  - Path: Kits/CleanCity/Vent.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Trim, Materials/Metal]
+  - Path: Kits/CleanCity/AirHandler.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Trim, Materials/Metal]
+  - Path: Kits/CleanCity/SolarPanel.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Metal, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Antenna.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Trim, Materials/Metal]
+  - Path: Kits/CleanCity/WaterTank.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Trim, Materials/Metal]
+  - Path: Kits/CleanCity/Skylight.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Metal, Materials/Trim, Materials/Glass]
+  - Path: Kits/CleanCity/Lamp.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Trim, Materials/Metal, Materials/Lens]
+  - Path: Kits/CleanCity/Bench.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Metal, Materials/Trim]
+  - Path: Kits/CleanCity/Bollard.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Metal, Materials/Trim]
+  - Path: Kits/CleanCity/Planter.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Metal, Materials/Concrete, Materials/Grass]
+  - Path: Kits/CleanCity/Road.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Asphalt]
+  - Path: Kits/CleanCity/Paving.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Paving]
+  - Path: Kits/CleanCity/YardPaving.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/YardPaving]
+  - Path: Kits/CleanCity/Grass.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Build.py
+    Uses: [Materials/Grass]
+  - Path: Nature/IslandTree01
+    Origin: Library
+    Name: Island Tree 01
+    Source: https://polyhaven.com/a/island_tree_01
+    Author: Rob Tuytel, Rico Cilliers
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 1599403 to 4807 triangles, scaled and grounded, converted maps to 2048 PNG. Rebuilt branches and masked foliage from scanned leaf atlas and canopy positions.
+  - Path: Nature/IslandTree02
+    Origin: Library
+    Name: Island Tree 02
+    Source: https://polyhaven.com/a/island_tree_02
+    Author: Rob Tuytel, Rico Cilliers
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 1072213 to 4806 triangles, scaled and grounded, converted maps to 2048 PNG. Rebuilt branches and masked foliage from scanned leaf atlas and canopy positions.
+  - Path: Nature/IslandTree03
+    Origin: Library
+    Name: Island Tree 03
+    Source: https://polyhaven.com/a/island_tree_03
+    Author: Rob Tuytel, Rico Cilliers
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 2085320 to 4808 triangles, scaled and grounded, converted maps to 2048 PNG. Rebuilt branches and masked foliage from scanned leaf atlas and canopy positions.
+  - Path: Nature/Shrub01
+    Origin: Library
+    Name: Shrub 01
+    Source: https://polyhaven.com/a/shrub_01
+    Author: Rico Cilliers
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 156012 to 1449 triangles, scaled and grounded, converted maps to 2048 PNG. Selected rightmost specimen, packed alpha.
+  - Path: Nature/Shrub02
+    Origin: Library
+    Name: Shrub 02
+    Source: https://polyhaven.com/a/shrub_02
+    Author: Rico Cilliers
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 7590 to 1450 triangles, scaled and grounded, converted maps to 2048 PNG. Selected variant A, packed alpha.
+  - Path: Nature/Rock07
+    Origin: Library
+    Name: Rock 07
+    Source: https://polyhaven.com/a/rock_07
+    Author: Jenelle van Heerden
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 14844 to 1420 triangles, scaled and grounded, converted maps to 2048 PNG. Kept scan UVs.
+  - Path: Nature/Rock09
+    Origin: Library
+    Name: Rock 09
+    Source: https://polyhaven.com/a/rock_09
+    Author: Jenelle van Heerden
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 12416 to 1420 triangles, scaled and grounded, converted maps to 2048 PNG. Kept scan UVs.
+  - Path: Nature/MoonRock01
+    Origin: Library
+    Name: Moon Rock 01
+    Source: https://polyhaven.com/a/moon_rock_01
+    Author: Greg Zaal, Rico Cilliers, Jenelle van Heerden, Dario Barresi
+    Licence: CC0-1.0
+    Retrieved: 2026-12-20
+    Changes: Blender 5.3.1 reduced 9958 to 1420 triangles, scaled and grounded, converted maps to 2048 PNG. Kept scan UVs.
+  - Path: Source/Nature/Previews
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/CleanCity/Preview.py and Source/Nature/Landscape.py
+    Uses:
+      - Kits/CleanCity/AirHandler.gltf
+      - Kits/CleanCity/Antenna.gltf
+      - Kits/CleanCity/Balcony.gltf
+      - Kits/CleanCity/Bench.gltf
+      - Kits/CleanCity/Bollard.gltf
+      - Kits/CleanCity/Corner.gltf
+      - Kits/CleanCity/CurtainWall.gltf
+      - Kits/CleanCity/CurtainWallSpandrel.gltf
+      - Kits/CleanCity/Door.gltf
+      - Kits/CleanCity/Garage.gltf
+      - Kits/CleanCity/Grass.gltf
+      - Kits/CleanCity/Lamp.gltf
+      - Kits/CleanCity/Louvre.gltf
+      - Kits/CleanCity/Paving.gltf
+      - Kits/CleanCity/Planter.gltf
+      - Kits/CleanCity/Road.gltf
+      - Kits/CleanCity/RoofCorner.gltf
+      - Kits/CleanCity/RoofDeck.gltf
+      - Kits/CleanCity/RoofEdge.gltf
+      - Kits/CleanCity/Shopfront.gltf
+      - Kits/CleanCity/ShopfrontRecessed.gltf
+      - Kits/CleanCity/Skylight.gltf
+      - Kits/CleanCity/SolarPanel.gltf
+      - Kits/CleanCity/Vent.gltf
+      - Kits/CleanCity/WallPlain.gltf
+      - Kits/CleanCity/WallSeam.gltf
+      - Kits/CleanCity/WallWindow.gltf
+      - Kits/CleanCity/WallWindowTall.gltf
+      - Kits/CleanCity/WallWindowWide.gltf
+      - Kits/CleanCity/WaterTank.gltf
+      - Kits/CleanCity/YardPaving.gltf
+      - Nature/IslandTree01
+      - Nature/IslandTree02
+      - Nature/IslandTree03
+      - Nature/MoonRock01
+      - Nature/Rock07
+      - Nature/Rock09
+      - Nature/Shrub01
+      - Nature/Shrub02
+  - Path: Materials/Boardwalk
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Canvas
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Dust
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/PackedEarth
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Plaster
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Timber
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Kits/DesertWestern
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Desert/Build.py and Source/Desert/Check.py
+    Uses:
+      - Materials/Plaster
+      - Materials/Timber
+      - Materials/Glass
+      - Materials/PackedEarth
+      - Materials/Dust
+      - Materials/Boardwalk
+      - Materials/Lens
+      - Materials/Metal
+      - Materials/Canvas
+  - Path: Source/Desert/DesertWestern.blend
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Desert/Preview.py
+    Uses:
+      - Kits/DesertWestern
+      - Nature/Shrub01
+      - Nature/Shrub02
+      - Nature/Rock07
+  - Path: Source/Desert/Previews/DesertWestern
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Desert/Preview.py
+    Changes: Before.png and BeforeOverview.png preserve the renders from 20e9137. Other views include the architectural detail pass.
+    Uses:
+      - Kits/DesertWestern
+      - Nature/Shrub01
+      - Nature/Shrub02
+      - Nature/Rock07

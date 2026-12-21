@@ -14,7 +14,7 @@ Clean, futuristic cities. Each biome's town may have a flavour of its own, such 
 | --- | --- |
 | `Materials/` | Surfaces: a folder for each, with its colour, normal and mask textures at 2048 × 2048 |
 | `Kits/CleanCity/` | Modular building pieces for the clean, futuristic towns |
-| `Kits/DesertWestern/` | The desert town's pieces |
+| `Kits/DesertWestern/` | The sci-fi frontier town |
 | `Nature/` | Trees, plants and rocks |
 | `Props/` | Street furniture, vehicles and other small things |
 | `Source/` | What assets are made from: Blender files, generators' inputs. Not part of a pack |
