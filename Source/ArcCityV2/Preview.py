@@ -419,18 +419,20 @@ def entrance(z=0):
         put('IslandTree01',x,-12,.42,.51)
 
 
-def residence():
-    for i in range(6):
+def residence(floors=6):
+    roof = floors*3
+    mid = (floors//2-3)*3
+    for i in range(floors):
         z = 3*i
         slab(shell,0,0,z,31.8,12,.25,1.24)
-        sides(15.52,-5.75,5.73,z,1.57 if i==5 else 3)
+        sides(15.52,-5.75,5.73,z,1.57 if i==floors-1 else 3)
         for sign in (-1,1):
             x = sign*9
             inset = (i+(sign==1))%2
             y = -5.42+inset*1.24
             facade(x-6.16,x+6.16,y,z+.22,2.78,True)
             if i:
-                balcony(x,y,z+.24,11.64,2.64+inset*.87,i==3)
+                balcony(x,y,z+.24,11.64,2.64+inset*.87,i==floors//2)
             else:
                 bed(x,-6.94,.02,9.6)
             for edge in (-1,1):
@@ -440,14 +442,14 @@ def residence():
         else:
             facade(-2.8,2.8,-4.68,z+.22,2.78)
     for x in (-2.76,2.76):
-        box(shell,x,-5.48,0,.49,2.49,17.97)
+        box(shell,x,-5.48,0,.49,2.49,roof-.03)
         for j in range(5):
-            box(oak,x+.155*(j-2),-6.8,0,.08,.23,17.75)
-    arch(-15.87,15.87,.08,18.12,-6.64,6,1.68,t=.55)
+            box(oak,x+.155*(j-2),-6.8,0,.08,.23,roof-.25)
+    arch(-15.87,15.87,.08,roof+.12,-6.64,6,1.68,t=.55)
     for sign in (-1,1):
-        path = [(sign*14.75,12.18)]+ramp(-6,12.18,-3,6) if sign<0 else []
+        path = [(sign*14.75,mid+12.18)]+ramp(-6,mid+12.18,-3,6) if sign<0 else []
         if not path:
-            path = [(0,9.18)]+ramp(.15,9.18,-3,6)+[(14.75,6.18)]
+            path = [(0,mid+9.18)]+ramp(.15,mid+9.18,-3,6)+[(14.75,mid+6.18)]
         sweep(path,-7.65,-6.51,.39)
     for x in (-10,-2,6,14):
         for y in (-8,-12,-16):
@@ -457,9 +459,9 @@ def residence():
         bed(x,-12,.02,7,True)
     slab(shell,0,-5.73,3.03,6.45,5.4,.29,.64)
     for x in (-9,0,9):
-        bed(x,-4.63,18.41,8.96,True)
+        bed(x,-4.63,roof+.41,8.96,True)
     for x in range(-9,11,3):
-        put('SolarPanel',x,1,18.41)
+        put('SolarPanel',x,1,roof+.41)
 
 
 
@@ -538,4 +540,5 @@ def tower():
 
 
 
-run()
+if __name__ == "__main__":
+    run()
