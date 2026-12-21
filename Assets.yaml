@@ -863,11 +863,17 @@ Assets:
     Author: OpenAI Codex
     Licence: CC0-1.0
     Made: Blender 5.3.1 from Source/Desert/Preview.py
+    Changes: Before.png and BeforeOverview.png preserve the renders from 20e9137. Other views include the architectural detail pass.
     Uses:
       - Kits/DesertWestern
       - Nature/Shrub01
       - Nature/Shrub02
       - Nature/Rock07
+  - Path: Materials/Bloom
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
   - Path: Kits/DesertPalace
     Origin: Made
     Author: OpenAI Codex
@@ -880,6 +886,9 @@ Assets:
       - Materials/PackedEarth
       - Materials/Dust
       - Materials/PalmLeaf
+      - Materials/Bloom
+      - Materials/Metal
+      - Materials/Lens
       - Materials/Flagstone
       - Materials/Stucco
       - Materials/Zellij
@@ -899,6 +908,7 @@ Assets:
     Author: OpenAI Codex
     Licence: CC0-1.0
     Made: Blender 5.3.1 from Source/Desert/Preview.py
+    Changes: Before.png and BeforeOverview.png preserve the renders from 20e9137. Other views include the architectural detail pass.
     Uses:
       - Kits/DesertPalace
       - Nature/Shrub01

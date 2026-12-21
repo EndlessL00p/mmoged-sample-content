@@ -192,7 +192,7 @@
     {
       "bufferView": 10,
       "componentType": 5126,
-      "count": 168,
+      "count": 424,
       "max": [
         1.0149999856948853,
         1.0299999713897705,
@@ -208,25 +208,25 @@
     {
       "bufferView": 11,
       "componentType": 5126,
-      "count": 168,
+      "count": 424,
       "type": "VEC3"
     },
     {
       "bufferView": 12,
       "componentType": 5126,
-      "count": 168,
+      "count": 424,
       "type": "VEC2"
     },
     {
       "bufferView": 13,
       "componentType": 5126,
-      "count": 168,
+      "count": 424,
       "type": "VEC4"
     },
     {
       "bufferView": 14,
       "componentType": 5123,
-      "count": 312,
+      "count": 792,
       "type": "SCALAR"
     }
   ],
@@ -293,38 +293,38 @@
     },
     {
       "buffer": 0,
-      "byteLength": 2016,
+      "byteLength": 5088,
       "byteOffset": 19848,
       "target": 34962
     },
     {
       "buffer": 0,
-      "byteLength": 2016,
-      "byteOffset": 21864,
+      "byteLength": 5088,
+      "byteOffset": 24936,
       "target": 34962
     },
     {
       "buffer": 0,
-      "byteLength": 1344,
-      "byteOffset": 23880,
+      "byteLength": 3392,
+      "byteOffset": 30024,
       "target": 34962
     },
     {
       "buffer": 0,
-      "byteLength": 2688,
-      "byteOffset": 25224,
+      "byteLength": 6784,
+      "byteOffset": 33416,
       "target": 34962
     },
     {
       "buffer": 0,
-      "byteLength": 624,
-      "byteOffset": 27912,
+      "byteLength": 1584,
+      "byteOffset": 40200,
       "target": 34963
     }
   ],
   "buffers": [
     {
-      "byteLength": 28536,
+      "byteLength": 41784,
       "uri": "Fountain.bin"
     }
   ],

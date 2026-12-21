@@ -16,7 +16,7 @@ def noise(w,h):
 for name,color in dict(PalmLeaf=(87,117,48),Plaster=(243,236,220),Timber=(191,158,121),Canvas=(209,89,39),
                        Dust=(211,168,120),PackedEarth=(180,132,88),Boardwalk=(157,107,74),
                        Zellij=(23,94,98),Stucco=(249,223,183),Flagstone=(227,191,155),
-                       Water=(38,122,118)).items():
+                       Water=(38,122,118),Bloom=(195,33,60)).items():
     grain = noise(512,512)*3+noise(64,64)*4+noise(12,12)*5
     a = Image.new('RGB',(N,N),color)
     d = ImageDraw.Draw(a)
@@ -63,13 +63,39 @@ for name,color in dict(PalmLeaf=(87,117,48),Plaster=(243,236,220),Timber=(191,15
             for k,paths in enumerate(letters):
                 for path in paths:
                     d.line([(203+k*244+int(u)*45,i+126+int(v)*43) for u,v in zip(path[::2],path[1::2])],fill=(254,218,142),width=30,joint='curve')
+    # Use a separate seed so patina changes don't reshuffle the base grain.
+    base_rng = rng
+    rng = np.random.default_rng(733+sum(map(ord,name)))
+    wear = np.zeros_like(grain)
+    if name=='Plaster':
+        # Capillary staining at the foot and vertical rain tracks under the cap.
+        level = (2048-y)/512
+        grit = noise(390,390)
+        pits = noise(91,77)+.56*grit+.44*noise(21,21)
+        damp = np.clip(1-level*2.4+.23*noise(21,12)+.08*grit,0,1)
+        runoff = np.maximum(0,noise(118,4)) * np.exp(-abs(level-3)*3)
+        wear = 62*damp + 33*runoff + 38*np.clip(pits-1.34,0,1)
+        grain += noise(15,19)*7+grit*5
+    if name in ('Timber','Boardwalk','Canvas','Flagstone','Zellij','Stucco'):
+        wear = 30*np.clip(noise(105,87)+noise(480,480)*.55-.97,0,1)
+        grain += noise(18,18)*8
+    if name in ('Dust','PackedEarth'):
+        grain += noise(28,24)*7+noise(750,610)*6
+        for i in range(12500):
+            u,v=rng.integers(0,N,2)
+            r=int(rng.exponential(2))+1
+            d.ellipse((u,v,u+r,v+r*.67),tuple(int(t*.64) for t in color))
+    rng=base_rng
     rgb = np.asarray(a,dtype='f')+grain[:,:,None]
-    height = grain*.012+np.asarray(a,dtype='f').mean(2)*.004
+    rgb -= wear[:,:,None]*np.array([.87,1.,1.08],dtype='f')
+    height = -.014*wear + grain*.012+np.asarray(a,dtype='f').mean(2)*.004
     if name=='Water': height=grain*.02
     normal = np.stack([np.roll(height,1,1)-np.roll(height,-1,1),np.roll(height,-1,0)-np.roll(height,1,0),np.ones_like(height)],2)
     normal /= np.linalg.norm(normal,axis=2,keepdims=True)
     orm = np.empty_like(rgb)
     orm[:]=(255,rough,0)
+    orm[:,:,0] -= wear*.55
+    orm[:,:,1] += wear*.5
     (root/name).mkdir(exist_ok=True)
     for suffix,data in [('colour',rgb),('n',127.5+normal*127.5),('orm',orm)]:
         Image.fromarray(np.clip(data,0,255).astype('uint8')).save(root/name/f'{name}_{suffix}.png',compress_level=2)

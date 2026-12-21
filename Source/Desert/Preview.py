@@ -62,6 +62,12 @@ for path in sorted((src.parents[1] / 'Kits'/style).glob('*.gltf')):
     obj, = bpy.context.selected_objects
     name = path.stem
     pieces[name] = obj.data
+    if name=='Fountain':
+        for slot in obj.material_slots:
+            if slot.material.name.split('.')[0]=='Water':
+                shader=next(n for n in slot.material.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
+                shader.inputs['Transmission Weight'].default_value=.58
+                shader.inputs['IOR'].default_value=1.33
     centre = sum(map(Vector,obj.bound_box),Vector())/8
     size = max(obj.dimensions)*1.55
     flat = name in ('RoofDeck','Pool','Road','Paving','YardPaving')
@@ -127,6 +133,15 @@ def block(x,y,w,d,f,p,main=0,sign=False):
                     part='WallSign'
                 elif (floor+i+side)%4==0:
                     part='WallPlain'
+                if palace and floor==f-1 and f>1 and (i+side)%2==0:
+                    part='Gallery'
+                if not palace and side==main:
+                    if floor==0 and part=='Porch' and (i==0 or x==19):
+                        part='Exchange'
+                    if floor==1 and y>0 and part!='WallSign' and (i==0 or sign):
+                        part='Balcony'
+                if palace and x==0 and part=='Door':
+                    part='Portal'
                 clad(part,a,b,3*floor,side,p)
             clad('RoofEdge',a,b,3*f,side,p)
         a,b=x+dx*2*m-dy*2*n,y+dy*2*m+dx*2*n
@@ -194,6 +209,14 @@ if palace:
         block(side*19,16,2,2,2,1)
     block(0,16,5,2,2,0)
     block(0,23,2,1,4,1)
+    for x,y,h in [(0,23,12),(-12,15,9),(12,15,9),(-19,16,6),(19,16,6)]:
+        place('Cupola',x,y,h).scale=(1.75,1.75,1.5) if x==0 else (1,1,1.37)
+    for side in [-1,1]:
+        for y in [-3,4,10]:
+            place('Lantern',side*3.62,y,0).scale=(.75,)*3
+        for y in [-8,0,8]:
+            place('Cupola',side*14,y,3)
+        place('Beacon',side*8,17,6)
     for i in range(-2,3):
         for j in range(-3,3):
             pool=i==0 and j in [-3,-2,-1,0,1]
@@ -207,6 +230,10 @@ if palace:
             slab(soil,x,j,.485,2.56,5.56,.02)
             palm=clad('Palm',x,j,.5,random.random()*4,0)
             palm.scale=(1,1,random.uniform(.95,1.33))
+            for edge in [-1,1]:
+                for k in range(8):
+                    bush=place('Oleander',x+edge*.94,j-2.23+k*.64,.50,k*.63)
+                    bush.scale=(.85,.86,1.16+.28*math.sin(k))
             for k in range(32):
                 scatter(x+random.uniform(-.95,.95),j+random.uniform(-2.3,2.3),'Shrub0'+str(k%2+1),.49,random.uniform(.85,1.36))
     for y in [-12,8]:
@@ -223,17 +250,45 @@ else:
     for x,y,n,f,p,sign in [(-20,12,3,1,1,False),(-6,12,3,2,0,True),(7,12,3,1,1,False),(19,12,2,3,0,False),(29,12,2,1,1,False),(-17,-12,3,2,1,False),(13,-12,3,1,0,False),(25,-12,2,2,1,False)]:
         block(x,y,n,2,f,p,0 if y>0 else 2,sign)
         clad('WaterTower' if f==2 else 'Tank',x-2,y,3*f,0,p)
-        clad('WindPump',x+1.5,y-2,3*f,0,p)
-        for offset in [-3.5,3.5]:
+        clad('Relay' if x in [-6,7,25] else 'WindPump',x+1.5,y-2,3*f,0,p)
+        if x in [-6,19,-17,29]:
+            place('Beacon',x-2.9,y-2.96,3*f)
+        if y>0 and n==3:
+            for k in range(3):
+                clad('Cargo',x-5.36+(k%2)*1.30,5.89,.01+.92*(k//2),0,p)
+        for offset in [3.5] if y>0 else [-3.5,3.5]:
             clad('Rail',x+offset,4.63 if y>0 else -4.63,.01,0,p)
     for x in [-13,.48,13.9,24]:
         clad('SolarMast',x,5.17,.01,0,0)
+    # Paired insulated power lines hung from the crossarms.
+    for a,b in [((-8.9,9.04,10.36),(16.1,9.04,13.36)),((16.1,9.04,13.36),(26.1,9.04,7.36))]:
+        for offset in [-.78,.78]:
+            cable=bpy.data.curves.new('Feeder','CURVE')
+            cable.dimensions='3D'
+            cable.bevel_depth=.027
+            path=cable.splines.new('POLY')
+            path.points.add(24)
+            for k,point in enumerate(path.points):
+                t=k/24
+                point.co=(*((Vector(a).lerp(Vector(b),t))+Vector((offset,0,-8*t*(1-t)))),1)
+            cable.materials.append(soil)
+            scene.collection.objects.link(bpy.data.objects.new('Feeder',cable))
     for i in range(95):
         x=random.uniform(-28,30)
         y=random.choice([-1,1])*random.uniform(3.5,4)
         scatter(x,y,'Rock07' if i%4 else 'Shrub02',0,random.uniform(.05,.29))
     camera=((-15.5,-7.6,3.8),(-3,9,2.98),29)
 
+# Raised transit corridor behind the district. The lower deck clears roof equipment.
+track_y=39 if palace else 31
+height=16 if palace else 12.9
+for i in range(-10,11):
+    place('Guideway',8*i,track_y,height)
+    if i%3==0:
+        pier=clad('Pier',8*i,track_y,0,0,1)
+        pier.scale.z=height/16
+for i in range(3):
+    place('Shuttle',(10 if palace else 11)+8*i,track_y,height+1.7)
 mix.inputs[2].default_value=(.41,.74,1.17,1)
 scene.view_settings.exposure=-.45
 scene.view_settings.look='AgX - Medium High Contrast'

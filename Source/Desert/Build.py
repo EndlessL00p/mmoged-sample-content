@@ -312,6 +312,8 @@ def court():
             face(S,(u,1.77,1.44),(u,2.87,1.44),(u,2.87,1.08),(u,1.77,1.08))
     solid(P,0,2.86,.75,3.79,.11,1.5)
     solid(Z,0,2.79,1.45,3.73,.065,.071)
+    for i in range(-5,6):
+        solid(S,i*.318,2.68,1.32,.088,.104,.34)
     export('Arcade')
     drum(Z,0,0,0,1.23,.17,12)
     drum(P,0,.17,0,1.13,.055,12)
@@ -320,6 +322,14 @@ def court():
     drum(Z,0,.79,0,.16,.22,16,3.6)
     drum('Water',0,1.01,0,.53,.02,16)
     drum(P,0,1.03,0,.063,.21,12)
+    # Narrow spillways shed water from the upper dish into the lower basin.
+    for i in range(4):
+        a=i*pi/2
+        def stream(t):
+            r=.49+.41*t
+            return section(r*cos(a),1.027-.79*t*t,r*sin(a),.014,.014)
+        for j in range(5):
+            join('Water',stream((j+1)/5),stream(j/5))
     export('Fountain')
     for j in range(20):
         drum(T,0,j*.26,0,.207,.26,9,1.22)
@@ -336,12 +346,194 @@ def court():
                 face('PalmLeaf',*quad)
     export('Palm')
 
+
+def transit():
+    # Eight-metre guideway. Alternating shear braces expose the service void.
+    light='Lens'
+    solid(M,0,.23,0,8,.36,1.88)
+    solid(M,0,1.36,0,8,.18,2.36)
+    for side in [-1,1]:
+        z=side*.98
+        solid(M,0,0,z,8,.24,.24)
+        solid(light,0,.08,1.11*side,7.84,.057,.025)
+        solid(M,0,1.54,z,8,.16,.12)
+        for i in range(8):
+            x=i-3.5
+            skew=.42*(-1)**i
+            base=section(x-skew,.24,z,.16,.17)
+            join(M,base,section(x+skew,1.36,z,.16,.17))
+        for x in [-3.85,0,3.85]:
+            solid(M,x,.2,z,.18,1.22,.24)
+            solid(light,x,.32,side*1.113,.065,.26,.02)
+    export('Guideway')
+    solid(M,0,0,0,2.6,1.1,2.8,.34,.8)
+    solid(P,0,1.1,0,1.84,13.9,2,.19,.54)
+    for side in [-1,1]:
+        solid(M,side*.54,1,0,.2,14,1.44)
+        solid(M,0,1,side*.78,.56,13,.45)
+        solid(light,0,1.3,side*1.02,.085,12.6,.035)
+    for y in [1.2,7,13.6]:
+        solid(M,0,y,0,1.99,.32,2.21,.18)
+    solid(M,0,14,0,1.54,1.7,1.61,.13,2.2)
+    solid(M,0,15.7,0,3.76,.3,3.7,.26)
+    export('Pier')
+    solid(M,0,0,0,6.35,.3,1.62,.4)
+    solid(M,0,.3,0,7.8,.67,2.15,.72)
+    solid(G,0,.97,0,7.8,.86,2.15,.72,.84)
+    solid(M,0,1.83,0,6.59,.29,1.82,.6,.85)
+    for side in [-1,1]:
+        solid(M,0,.43,side*1.08,6.28,.31,.065)
+        solid(light,0,.51,side*1.12,5.98,.092,.023)
+        for x in [-2.1,-.75,.75,2.1]:
+            solid(M,x,.96,side*.96,.077,.88,.26)
+        for z in [-.37,.37]:
+            solid(light,side*3.903,.62,z,.035,.099,.47)
+    # Glass and metal supply the streamlined shell.
+    export('Shuttle')
+    drum(M,0,0,0,.45,.38,10,.68)
+    drum(M,0,.38,0,.16,3.63,10,.65)
+    for y in [.54,3.12,3.81]:
+        drum(M,0,y,0,.26,.19,10)
+        drum(light,0,y+.19,0,.213,.081,10)
+    solid(M,0,4,0,1.83,.12,.18)
+    for x in [-.78,0,.78]:
+        drum(M,x,4.12,0,.081,.39,8)
+        drum(light,x,4.51,0,.055,.15,8)
+    drum(M,0,4.66,0,.036,1.34,8,.46)
+    export('Beacon')
+
+def courtyard_detail():
+    # Low flowering ground cover with radial sprays of leaves.
+    for i in range(18):
+        a=i*2.4
+        r=.16+.21*(i%5)/4
+        h=.26+.18*(i%3)/2
+        x,z=r*cos(a),r*sin(a)
+        for j in range(4):
+            b=a+j*2*pi/5
+            u,v=.082*cos(b),.082*sin(b)
+            face('PalmLeaf',(x*.55,0,z*.55),(x+v,h*.72,z-u),
+                 (x+u*1.7,h+.03,z+v*1.7),(x-v,h*.72,z+u))
+        if i%3:
+            drum('Bloom',x,h-.03,z,.047,.074,5,1.38)
+            drum('Bloom',x,h+.044,z,.064,.031,5,.53)
+    export('Oleander')
+    # Faceted glazed dome with a stepped bronze finial.
+    drum(Z,0,0,0,1.37,.73,16)
+    drum(M,0,.73,0,1.46,.11,16)
+    for i in range(4):
+        radii=[1.41,1.35,1.14,.78,.19]
+        drum(Z,0,.84+i*.277,0,radii[i],.277,16,radii[i+1]/radii[i])
+    drum(M,0,1.948,0,.19,.19,10,.44)
+    drum(M,0,2.138,0,.075,.35,8,.13)
+    export('Cupola')
+    ring=join(P,wall(),rect(1.72,1.23,1.5,0,.06))
+    ring=join(S,ring,rect(1.6,1.13,1.5,-.22,.05))
+    face(G,*ring)
+    for x in [-1.52,-.51,.51,1.52]:
+        drum(S,x,.45,.25,.09,1.55,8,.75)
+        solid(S,x,1.98,.25,.27,.17,.28)
+    for x in [-1.01,0,1.01]:
+        arc=[(x+.485*cos(pi*i/12),2.08+.46*sin(pi*i/12),.41) for i in range(13)]
+        face(S,*reversed(arc),(x+.485,2.66,.41),(x-.485,2.66,.41))
+        join(S,arc,[(u,v,.17) for u,v,z in arc])
+    solid(S,0,.29,.3,3.53,.18,.76)
+    solid(S,0,2.64,.34,3.62,.14,.84)
+    for i in range(15):
+        solid(S,(i-7)*.224,.46,.55,.067,.54,.084)
+    solid(S,0,.96,.55,3.31,.09,.16)
+    export('Gallery')
+    # Recessed timber double door framed by a cusped tile archivolt.
+    ring=join(P,wall(),rect(1.67,1.32,1.5,0))
+    ring=join(Z,ring,rect(1.53,1.27,1.5,.064))
+    ring=join(P,ring,rect(1.42,1.22,1.5,.088))
+    arc=[(1.06*cos(pi*i/24),1.48+(1.13+.052*(i%2))*sin(pi*i/24),.088) for i in range(25)]
+    face(Z,*reversed(arc),(1.06,2.72,.088),(-1.06,2.72,.088))
+    for side in [-1,1]:
+        x=side*1.24
+        face(Z,(x-.18,.28,.088),(x+.18,.28,.088),(x+.18,2.72,.088),(x-.18,2.72,.088))
+        solid(P,side*1.24,.29,.045,.194,1.2,.109)
+        for y in [.31,1.36]:
+            solid(P,side*1.24,y,.039,.31,.12,.12)
+    rim=arc+[(-1.06,.28,.088),(1.06,.28,.088)]
+    back=join(P,rim,[(x,y,-.195) for x,y,z in rim])
+    face(T,*back)
+    for i in range(-5,6):
+        solid(T,i*.18,.3,-.163,.025,2.18-.023*i*i,.045)
+    for side in [-1,1]:
+        for y in [.5,1.04,1.58]:
+            solid(Z,.52*side,y,-.116,.98,.053,.073)
+        solid(Z,.106*side,.8,-.075,.065,.48,.099)
+    export('Portal')
+    for y,r,h,t in [(0,.25,.12,.82),(.12,.13,.75,.72),(.87,.13,.14,1.6),(1.01,.27,.09,1),(1.61,.29,.07,1),(1.68,.28,.26,.17)]:
+        drum(M,0,y,0,r,h,8,t)
+    drum('Lens',0,1.10,0,.178,.51,8)
+    for i in range(8):
+        drum(M,.21*cos(i*pi/4),1.1,.21*sin(i*pi/4),.02,.51,5)
+    export('Lantern')
+
+def frontier_detail():
+    for shop in [False,True]:
+        ring=join(P,wall(),rect(1.68,1.23,1.5,0,.16))
+        ring=join(T,ring,rect(1.55,1.08,1.5,-.22,.12))
+        face(G,*ring)
+        for x in [-.92,0,.92]:
+            solid(T,x,.42,-.12,.067,2.16,.21)
+        solid(T,0,2.07,-.11,3.11,.083,.2)
+        if shop:
+            solid(T,0,.32,.11,3.21,.65,.55)
+            solid(T,0,.97,.29,3.52,.105,.97)
+            for i in range(9):
+                solid(T,(i-4)*.36,.41,.412,.29,.45,.07)
+            for x in [-1.54,1.54]:
+                solid(T,x,1.06,.54,.11,1.58,.12)
+            for x in range(-6,7):
+                solid(T,x*.276,2.64,.61,.14,.14,1.45)
+            solid(T,0,2.53,1.04,3.56,.15,.14)
+        else:
+            solid(T,0,.27,.51,3.58,.16,1.27)
+            for x in [-1.66,1.66]:
+                solid(T,x,.43,1.03,.12,2.24,.13)
+                solid(T,x,1.17,.47,.1,.1,1.22)
+            for i in range(15):
+                solid(T,(i-7)*.213,.42,1.04,.058,.78,.065)
+            solid(T,0,1.17,1.04,3.49,.11,.14)
+            solid(T,0,2.6,.48,3.62,.15,1.41)
+            for i in range(7):
+                solid(T,(i-3)*.51,2.5,.63,.12,.12,1.12)
+        export('Exchange' if shop else 'Balcony')
+    solid(M,0,0,0,1.75,.21,1.35,.15)
+    solid(M,0,.21,0,.31,.63,.42)
+    # Concentric rings form a rooftop transmission array.
+    def loop(r,z):
+        return [(r*cos(i*pi/12),1.54+r*sin(i*pi/12),z) for i in range(24)]
+    for r,inner,z,mat in [(.94,.79,0,M),(.79,.71,.1,'Lens'),(.71,.65,0,M)]:
+        join(mat,loop(r,z),loop(inner,z))
+        join(mat,loop(inner,z-.12),loop(r,z-.12))
+    join(M,loop(.94,-.12),loop(.94,0))
+    join(M,loop(.65,0),loop(.65,-.12))
+    solid(M,0,1.5,-.065,1.77,.071,.11)
+    solid('Lens',0,1.4,0,.27,.27,.23)
+    export('Relay')
+    solid(T,0,0,0,1.22,.88,.82,.084)
+    for x in [-.46,.46]:
+        solid(M,x,0,0,.093,.92,.87,.021)
+    for y in [.06,.71]:
+        solid(M,0,y,0,1.27,.089,.86,.09)
+    solid(M,0,.43,.421,.38,.19,.04)
+    solid('Lens',0,.48,.45,.23,.041,.035)
+    export('Cargo')
+
 for palace in [False,True]:
     KIT=Path(__file__).resolve().parents[2]/'Kits'/('DesertPalace' if palace else 'DesertWestern')
     KIT.mkdir(exist_ok=True)
     structure()
+    transit()
     if palace:
         bpy.data.materials.new('PalmLeaf')
+        bpy.data.materials.new('Bloom')
         court()
+        courtyard_detail()
     else:
         western()
+        frontier_detail()

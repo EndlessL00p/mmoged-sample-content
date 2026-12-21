@@ -12,9 +12,18 @@ Pieces:
   - {Name: Road, File: Road.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-4.0, 0.0, -4.0, 4.0, 0.0, 4.0], Materials: [PackedEarth], Span: [2, 2]}
   - {Name: Paving, File: Paving.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-2.0, 0.0, -2.0, 2.0, 0.0, 2.0], Materials: [Flagstone], Span: [1, 1]}
   - {Name: YardPaving, File: YardPaving.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-4.0, 0.0, -4.0, 4.0, 0.0, 4.0], Materials: [Dust], Span: [2, 2]}
-  - {Name: Arcade, File: Arcade.gltf, Kind: Wall, Triangles: 454, Vertices: 800, Bounds: [-2.0, 0.0, -0.02, 2.0, 3.0, 1.5], Materials: [Plaster, Zellij, Stucco]}
+  - {Name: Guideway, File: Guideway.gltf, Kind: Street, Triangles: 368, Vertices: 720, Bounds: [-4.0, 0.0, -1.18, 4.0, 1.7, 1.18], Materials: [Metal, Lens]}
+  - {Name: Pier, File: Pier.gltf, Kind: Street, Triangles: 268, Vertices: 488, Bounds: [-1.88, 0.0, -1.85, 1.88, 16.0, 1.85], Materials: [Metal, Plaster, Lens]}
+  - {Name: Shuttle, File: Shuttle.gltf, Kind: Street, Triangles: 304, Vertices: 576, Bounds: [-3.9205, 0.0, -1.1315, 3.9205, 2.12, 1.1315], Materials: [Metal, Glass, Lens]}
+  - {Name: Beacon, File: Beacon.gltf, Kind: Street, Triangles: 496, Vertices: 840, Bounds: [-0.915, 0.0, -0.42798, 0.915, 6.0, 0.42798], Materials: [Metal, Lens]}
+  - {Name: Oleander, File: Oleander.gltf, Kind: Street, Triangles: 528, Vertices: 1152, Bounds: [-0.5016, 0.0, -0.40285, 0.44629, 0.515, 0.41657], Materials: [PalmLeaf, Bloom]}
+  - {Name: Portal, File: Portal.gltf, Kind: Wall, Triangles: 440, Vertices: 824, Bounds: [-2.0, 0.0, -0.195, 2.0, 3.0, 0.0995], Materials: [Plaster, Zellij, Timber]}
+  - {Name: Cupola, File: Cupola.gltf, Kind: RoofProp, Triangles: 424, Vertices: 684, Bounds: [-1.46, 0.0, -1.46, 1.46, 2.488, 1.46], Materials: [Zellij, Metal]}
+  - {Name: Gallery, File: Gallery.gltf, Kind: Wall, Triangles: 567, Vertices: 1077, Bounds: [-2.0, 0.0, -0.22, 2.0, 3.0, 0.76], Materials: [Plaster, Stucco, Glass]}
+  - {Name: Lantern, File: Lantern.gltf, Kind: Street, Triangles: 324, Vertices: 576, Bounds: [-0.29, 0.0, -0.29, 0.29, 1.94, 0.29], Materials: [Metal, Lens]}
+  - {Name: Arcade, File: Arcade.gltf, Kind: Wall, Triangles: 586, Vertices: 1064, Bounds: [-2.0, 0.0, -0.02, 2.0, 3.0, 1.5], Materials: [Plaster, Zellij, Stucco]}
   - {Name: Pool, File: Pool.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-2.0, 0.0, -2.0, 2.0, 0.0, 2.0], Materials: [Water], Span: [1, 1]}
-  - {Name: Fountain, File: Fountain.gltf, Kind: Street, Triangles: 340, Vertices: 552, Bounds: [-1.23, 0.0, -1.23, 1.23, 1.24, 1.23], Materials: [Zellij, Plaster, Water]}
+  - {Name: Fountain, File: Fountain.gltf, Kind: Street, Triangles: 500, Vertices: 808, Bounds: [-1.23, 0.0, -1.23, 1.23, 1.24, 1.23], Materials: [Zellij, Plaster, Water]}
   - {Name: Palm, File: Palm.gltf, Kind: Street, Triangles: 1816, Vertices: 4608, Bounds: [-2.49679, 0.0, -2.6129, 2.71054, 6.69143, 2.36464], Materials: [Timber, PalmLeaf]}
 Materials:
   - {Name: Plaster, Textures: Materials/Plaster, Tinted: true}
@@ -22,6 +31,9 @@ Materials:
   - {Name: Glass, Textures: Materials/Glass}
   - {Name: PackedEarth, Textures: Materials/PackedEarth}
   - {Name: Dust, Textures: Materials/Dust}
+  - {Name: Metal, Textures: Materials/Metal}
+  - {Name: Lens, Textures: Materials/Lens}
+  - {Name: Bloom, Textures: Materials/Bloom}
   - {Name: PalmLeaf, Textures: Materials/PalmLeaf}
   - {Name: Flagstone, Textures: Materials/Flagstone}
   - {Name: Stucco, Textures: Materials/Stucco}
