@@ -1,0 +1,32 @@
+Kit: DesertPalace
+Module: 4.0
+Storey: 3.0
+Pieces:
+  - {Name: WallPlain, File: WallPlain.gltf, Kind: Wall, Triangles: 106, Vertices: 180, Bounds: [-2.0, 0.0, -0.02, 2.0, 3.0, 0.043], Materials: [Plaster]}
+  - {Name: WallWindow, File: WallWindow.gltf, Kind: Wall, Triangles: 174, Vertices: 344, Bounds: [-2.0, 0.0, -0.23, 2.0, 3.0, 0.1], Materials: [Plaster, Zellij, Glass]}
+  - {Name: Door, File: Door.gltf, Kind: Wall, Triangles: 210, Vertices: 416, Bounds: [-2.0, 0.0, -0.24, 2.0, 3.0, 0.099], Materials: [Plaster, Zellij, Timber]}
+  - {Name: Corner, File: Corner.gltf, Kind: Corner, Triangles: 14, Vertices: 28, Bounds: [-0.3, 0.0, -0.3, 0.02, 3.0, 0.02], Materials: [Plaster]}
+  - {Name: RoofDeck, File: RoofDeck.gltf, Kind: RoofDeck, Triangles: 2, Vertices: 4, Bounds: [-2.0, 0.0, -2.0, 2.0, 0.0, 2.0], Materials: [Plaster]}
+  - {Name: RoofEdge, File: RoofEdge.gltf, Kind: RoofEdge, Triangles: 58, Vertices: 116, Bounds: [-2.0, 0.0, -0.3, 2.0, 1.0, -0.0], Materials: [Plaster, Zellij]}
+  - {Name: RoofCorner, File: RoofCorner.gltf, Kind: RoofCorner, Triangles: 21, Vertices: 37, Bounds: [-0.3, 0.0, -0.3, 0.02, 1.0, 0.02], Materials: [Plaster]}
+  - {Name: Road, File: Road.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-4.0, 0.0, -4.0, 4.0, 0.0, 4.0], Materials: [PackedEarth], Span: [2, 2]}
+  - {Name: Paving, File: Paving.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-2.0, 0.0, -2.0, 2.0, 0.0, 2.0], Materials: [Flagstone], Span: [1, 1]}
+  - {Name: YardPaving, File: YardPaving.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-4.0, 0.0, -4.0, 4.0, 0.0, 4.0], Materials: [Dust], Span: [2, 2]}
+  - {Name: Arcade, File: Arcade.gltf, Kind: Wall, Triangles: 454, Vertices: 800, Bounds: [-2.0, 0.0, -0.02, 2.0, 3.0, 1.5], Materials: [Plaster, Zellij, Stucco]}
+  - {Name: Pool, File: Pool.gltf, Kind: Ground, Triangles: 2, Vertices: 4, Bounds: [-2.0, 0.0, -2.0, 2.0, 0.0, 2.0], Materials: [Water], Span: [1, 1]}
+  - {Name: Fountain, File: Fountain.gltf, Kind: Street, Triangles: 340, Vertices: 552, Bounds: [-1.23, 0.0, -1.23, 1.23, 1.24, 1.23], Materials: [Zellij, Plaster, Water]}
+  - {Name: Palm, File: Palm.gltf, Kind: Street, Triangles: 1816, Vertices: 4608, Bounds: [-2.49679, 0.0, -2.6129, 2.71054, 6.69143, 2.36464], Materials: [Timber, PalmLeaf]}
+Materials:
+  - {Name: Plaster, Textures: Materials/Plaster, Tinted: true}
+  - {Name: Timber, Textures: Materials/Timber, Tinted: true}
+  - {Name: Glass, Textures: Materials/Glass}
+  - {Name: PackedEarth, Textures: Materials/PackedEarth}
+  - {Name: Dust, Textures: Materials/Dust}
+  - {Name: PalmLeaf, Textures: Materials/PalmLeaf}
+  - {Name: Flagstone, Textures: Materials/Flagstone}
+  - {Name: Stucco, Textures: Materials/Stucco}
+  - {Name: Zellij, Textures: Materials/Zellij}
+  - {Name: Water, Textures: Materials/Water}
+Palettes:
+  - {Name: Amber, Plaster: [0.89, 0.52, 0.31], Timber: [0.22, 0.13, 0.09]}
+  - {Name: Ivory, Plaster: [1, 0.88, 0.65], Timber: [0.23, 0.14, 0.11]}

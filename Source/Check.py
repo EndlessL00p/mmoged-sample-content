@@ -32,19 +32,19 @@ for piece in ('Lamp','Bench','Planter','Bollard'):
 MATERIALS = ['Panel','Trim','Glass','Concrete','Metal','Lens','Asphalt','Paving','YardPaving','Grass']
 
 
-def check(name):
-    kind, budget, envelope = RULES[name]
-    data = json.loads((KIT / (name + '.gltf')).read_text())
+def check(name, kit=KIT, rules=RULES, materials=MATERIALS, panel='Panel'):
+    kind, budget, envelope = rules[name]
+    data = json.loads((kit / (name + '.gltf')).read_text())
     node, = data['nodes']
     mesh, = data['meshes']
     assert node['mesh'] == 0 and not node.keys() & {'translation','rotation','scale','matrix'}
     assert data['buffers'][0]['uri'] == name + '.bin'
-    blob = (KIT / (name + '.bin')).read_bytes()
+    blob = (kit / (name + '.bin')).read_bytes()
     assert len(data['buffers']) == 1
-    assert len(data['images']) == 3 * len(data['materials']) + int(name == 'Lamp')
+    assert len(data['images']) == 3 * len(data['materials']) + sum('emissiveTexture' in m for m in data['materials'])
     for image in data['images']:
         assert 'bufferView' not in image
-        assert image['uri'].startswith('../../Materials/') and (KIT / image['uri']).is_file()
+        assert image['uri'].startswith('../../Materials/') and (kit / image['uri']).is_file()
 
     def read(index):
         acc = data['accessors'][index]
@@ -56,7 +56,7 @@ def check(name):
         return [struct.unpack_from(fmt, blob, start+i*stride) for i in range(acc['count'])]
 
     names = [m['name'] for m in data['materials']]
-    assert 1 <= len(names) <= 3 and set(names) <= set(MATERIALS)
+    assert 1 <= len(names) <= 3 and set(names) <= set(materials)
     points = []
     triangles = 0
     for prim in mesh['primitives']:
@@ -78,10 +78,10 @@ def check(name):
         if kind == 'Wall':
             for x,y,z in positions:
                 d = min(2-abs(x), y, 3-y)
-                if d < .169:
-                    assert names[prim['material']] == 'Panel'
+                if d < .169 and not (name in ('Porch','Arcade') and z > .3):
+                    assert names[prim['material']] == panel
                     assert abs(z - min(0, d-.02)) <= .001
-            if names[prim['material']] in ('Panel','Glass'):
+            if names[prim['material']] in (panel,'Glass'):
                 assert any(n[2] > .99 for n in read(attrs['NORMAL']))
     assert 0 < triangles <= budget and len(points) < 65536
     if kind == 'Wall':

@@ -778,3 +778,129 @@ Assets:
       - Kits/ArcCity/ParkResidenceShell.gltf
       - Kits/ArcCity/ReadingBay.gltf
       - Source/Neighbourhood/ArcGardens.blend
+  - Path: Materials/Boardwalk
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Canvas
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Dust
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Flagstone
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/PackedEarth
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/PalmLeaf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Plaster
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Stucco
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Timber
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Water
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Materials/Zellij
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Python, NumPy and Pillow from Source/Desert/Materials.py
+  - Path: Kits/DesertWestern
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Desert/Build.py and Source/Desert/Check.py
+    Uses:
+      - Materials/Plaster
+      - Materials/Timber
+      - Materials/Glass
+      - Materials/PackedEarth
+      - Materials/Dust
+      - Materials/Boardwalk
+      - Materials/Lens
+      - Materials/Metal
+      - Materials/Canvas
+  - Path: Source/Desert/DesertWestern.blend
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Desert/Preview.py
+    Uses:
+      - Kits/DesertWestern
+      - Nature/Shrub01
+      - Nature/Shrub02
+      - Nature/Rock07
+  - Path: Source/Desert/Previews/DesertWestern
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Desert/Preview.py
+    Uses:
+      - Kits/DesertWestern
+      - Nature/Shrub01
+      - Nature/Shrub02
+      - Nature/Rock07
+  - Path: Kits/DesertPalace
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Desert/Build.py and Source/Desert/Check.py
+    Uses:
+      - Materials/Plaster
+      - Materials/Timber
+      - Materials/Glass
+      - Materials/PackedEarth
+      - Materials/Dust
+      - Materials/PalmLeaf
+      - Materials/Flagstone
+      - Materials/Stucco
+      - Materials/Zellij
+      - Materials/Water
+  - Path: Source/Desert/DesertPalace.blend
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Desert/Preview.py
+    Uses:
+      - Kits/DesertPalace
+      - Nature/Shrub01
+      - Nature/Shrub02
+      - Nature/Rock07
+  - Path: Source/Desert/Previews/DesertPalace
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Desert/Preview.py
+    Uses:
+      - Kits/DesertPalace
+      - Nature/Shrub01
+      - Nature/Shrub02
+      - Nature/Rock07
