@@ -599,3 +599,182 @@ Assets:
       - Nature/IslandTree02
       - Nature/Shrub02
       - Nature/Rock09
+  - Path: Materials/GardenPalette
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+  - Path: Kits/ArcCity/LoungeSofa.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/IndoorPlant.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/LoungeBay.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/ReadingBay.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/GardenTrough.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/FlowerCluster.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/CafeSet.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/Bicycle.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/BannerLamp.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/HelixStair.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/GardenHouseShell.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/MewsShell.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/CourtyardShell.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/ParkResidenceShell.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/ExchangeShell.gltf
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Materials/GardenPalette
+  - Path: Kits/ArcCity/Assemblies.json
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Export.py
+    Uses:
+      - Kits/ArcCity/CourtyardShell.gltf
+      - Kits/ArcCity/ExchangeShell.gltf
+      - Kits/ArcCity/FlowerCluster.gltf
+      - Kits/ArcCity/GardenHouseShell.gltf
+      - Kits/ArcCity/HelixStair.gltf
+      - Kits/ArcCity/LoungeBay.gltf
+      - Kits/ArcCity/LoungeSofa.gltf
+      - Kits/ArcCity/MewsShell.gltf
+      - Kits/ArcCity/ParkResidenceShell.gltf
+      - Kits/ArcCity/Pergola.gltf
+      - Kits/ArcCity/ReadingBay.gltf
+      - Kits/CleanCity/Paving.gltf
+      - Kits/CleanCity/SolarPanel.gltf
+      - Nature/IslandTree01
+      - Nature/IslandTree02
+      - Nature/Rock09
+  - Path: Kits/ArcCity/Neighbourhood.json
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Build.py
+    Uses:
+      - Kits/ArcCity/Assemblies.json
+  - Path: Source/Neighbourhood/ArcGardens.blend
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Build.py
+    Uses:
+      - Kits/ArcCity/Pergola.gltf
+      - Kits/CleanCity/Bench.gltf
+      - Kits/CleanCity/Grass.gltf
+      - Kits/CleanCity/SolarPanel.gltf
+      - Nature/IslandTree01
+      - Nature/IslandTree02
+      - Nature/IslandTree03
+      - Nature/Rock07
+      - Nature/Rock09
+      - Nature/Shrub01
+      - Nature/Shrub02
+  - Path: Source/Neighbourhood/Previews
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Blender 5.3.1 from Source/Neighbourhood/Build.py and Source/Neighbourhood/Review.py
+    Uses:
+      - Kits/ArcCity/Assemblies.json
+      - Kits/ArcCity/BannerLamp.gltf
+      - Kits/ArcCity/Bicycle.gltf
+      - Kits/ArcCity/CafeSet.gltf
+      - Kits/ArcCity/CourtyardShell.gltf
+      - Kits/ArcCity/ExchangeShell.gltf
+      - Kits/ArcCity/FlowerCluster.gltf
+      - Kits/ArcCity/GardenHouseShell.gltf
+      - Kits/ArcCity/GardenTrough.gltf
+      - Kits/ArcCity/HelixStair.gltf
+      - Kits/ArcCity/IndoorPlant.gltf
+      - Kits/ArcCity/LoungeBay.gltf
+      - Kits/ArcCity/LoungeSofa.gltf
+      - Kits/ArcCity/MewsShell.gltf
+      - Kits/ArcCity/ParkResidenceShell.gltf
+      - Kits/ArcCity/ReadingBay.gltf
+      - Source/Neighbourhood/ArcGardens.blend

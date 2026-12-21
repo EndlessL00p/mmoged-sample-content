@@ -1,0 +1,184 @@
+{
+  "Buildings": [
+    {
+      "Name": "GardenHouse",
+      "Position": [
+        -56,
+        0,
+        34
+      ]
+    },
+    {
+      "Name": "GardenHouse",
+      "Position": [
+        -28,
+        0,
+        32
+      ]
+    },
+    {
+      "Name": "GardenHouse",
+      "Position": [
+        0,
+        0,
+        34
+      ]
+    },
+    {
+      "Name": "GardenHouse",
+      "Position": [
+        28,
+        0,
+        32
+      ]
+    },
+    {
+      "Name": "GardenHouse",
+      "Position": [
+        56,
+        0,
+        34
+      ]
+    },
+    {
+      "Name": "Mews",
+      "Position": [
+        -43,
+        0,
+        -7
+      ]
+    },
+    {
+      "Name": "Courtyard",
+      "Position": [
+        -43,
+        0,
+        -51
+      ]
+    },
+    {
+      "Name": "Courtyard",
+      "Position": [
+        43,
+        0,
+        -7
+      ]
+    },
+    {
+      "Name": "ParkResidence",
+      "Position": [
+        43,
+        0,
+        -51
+      ]
+    },
+    {
+      "Name": "Exchange",
+      "Position": [
+        0,
+        0,
+        -54
+      ]
+    },
+    {
+      "Name": "ParkResidence",
+      "Position": [
+        -60,
+        0,
+        -99
+      ]
+    },
+    {
+      "Name": "ParkResidence",
+      "Position": [
+        -20,
+        0,
+        -99
+      ]
+    },
+    {
+      "Name": "Mews",
+      "Position": [
+        20,
+        0,
+        -99
+      ]
+    },
+    {
+      "Name": "Mews",
+      "Position": [
+        60,
+        0,
+        -99
+      ]
+    }
+  ],
+  "Roads": [
+    {
+      "Position": [
+        0,
+        0,
+        56
+      ],
+      "Size": [
+        152,
+        8
+      ]
+    },
+    {
+      "Position": [
+        0,
+        0,
+        12
+      ],
+      "Size": [
+        152,
+        8
+      ]
+    },
+    {
+      "Position": [
+        0,
+        0,
+        -32
+      ],
+      "Size": [
+        152,
+        8
+      ]
+    },
+    {
+      "Position": [
+        0,
+        0,
+        -76
+      ],
+      "Size": [
+        152,
+        8
+      ]
+    },
+    {
+      "Position": [
+        -80,
+        0,
+        -10
+      ],
+      "Size": [
+        8,
+        164
+      ]
+    },
+    {
+      "Position": [
+        80,
+        0,
+        -10
+      ],
+      "Size": [
+        8,
+        164
+      ]
+    }
+  ]
+}

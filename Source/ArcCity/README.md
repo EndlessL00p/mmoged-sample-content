@@ -4,9 +4,11 @@ ArcCity uses complete glazed shells across multiple bays. The roof and end walls
 
 [Modules.yaml](../../Kits/ArcCity/Modules.yaml) records width, height and depth in engine metres. Each origin is the centre of its footprint at ground level, with +Z facing the street. Shells span multiples of four metres in plan and three metres vertically. A falling roof needs clearance above its lower end. The previews use scaled deck sections for steps and shortened terrace railings where the roof curves away.
 
-These modules are a visual study. They are independent of the CleanCity wall generator, which expects flat seams on individual 4 m walls. Stacked shells retain their full exteriors. No interior, collision or structural model is included. The opaque glazing uses a surface pattern to suggest curtains. The two house studies and tower use the existing park, street and solar assets for context.
+The original eleven modules are a visual study. They are independent of the CleanCity wall generator, which expects flat seams on individual 4 m walls. Stacked shells retain their full exteriors. The original modules have no interior, collision or structural model. The opaque glazing uses a surface pattern to suggest curtains. The two house studies and tower use the existing park, street and solar assets for context.
 
-## Rebuild
+See [Arc Gardens](../Neighbourhood/README.md) for the extended kit, furnished buildings and neighbourhood layouts. Its geometry has a separate generator.
+
+## Rebuild the original modules
 
 Run from the sample content repository root with NumPy, Pillow and Blender 5.3.1. The preview script imports the exported glTFs.
 

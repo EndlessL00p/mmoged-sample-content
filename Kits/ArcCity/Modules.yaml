@@ -13,3 +13,18 @@ Modules:
   - {Name: Deck, File: Deck.gltf, Size: [8, 0.24, 4], Triangles: 24}
   - {Name: Pergola, File: Pergola.gltf, Size: [4, 3, 4], Triangles: 276}
   - {Name: Terrace, File: Terrace.gltf, Size: [8, 1, 4], Triangles: 324}
+  - {Name: LoungeSofa, File: LoungeSofa.gltf, Size: [2.09, 0.85, 0.85], Triangles: 864}
+  - {Name: IndoorPlant, File: IndoorPlant.gltf, Size: [0.503974, 1.169549, 0.557575], Triangles: 116}
+  - {Name: LoungeBay, File: LoungeBay.gltf, Size: [4.083, 3, 3.671], Triangles: 2496}
+  - {Name: ReadingBay, File: ReadingBay.gltf, Size: [4.083, 3, 3.605], Triangles: 2544}
+  - {Name: GardenTrough, File: GardenTrough.gltf, Size: [3.6, 0.46, 0.88], Triangles: 280}
+  - {Name: FlowerCluster, File: FlowerCluster.gltf, Size: [1.028285, 0.73629, 0.661022], Triangles: 996}
+  - {Name: CafeSet, File: CafeSet.gltf, Size: [3.42, 2.88, 3.42], Triangles: 984}
+  - {Name: Bicycle, File: Bicycle.gltf, Size: [1.854, 1.122, 0.48], Triangles: 364}
+  - {Name: BannerLamp, File: BannerLamp.gltf, Size: [0.92, 5.23, 1.41], Triangles: 156}
+  - {Name: HelixStair, File: HelixStair.gltf, Size: [2.28, 4.7, 2.28], Triangles: 1448}
+  - {Name: GardenHouseShell, File: GardenHouseShell.gltf, Size: [23.065, 6.605, 13.46], Triangles: 5308}
+  - {Name: MewsShell, File: MewsShell.gltf, Size: [32.92, 12.87, 18.44], Triangles: 11308}
+  - {Name: CourtyardShell, File: CourtyardShell.gltf, Size: [32.92, 18.87, 18.44], Triangles: 16300}
+  - {Name: ParkResidenceShell, File: ParkResidenceShell.gltf, Size: [32.92, 27.87, 18.44], Triangles: 23788}
+  - {Name: ExchangeShell, File: ExchangeShell.gltf, Size: [32.62, 81.469996, 19.685], Triangles: 28816}
