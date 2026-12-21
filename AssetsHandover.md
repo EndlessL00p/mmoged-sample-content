@@ -38,6 +38,7 @@ Work in this order. Each stage ends pushed, with its previews, so the owner can 
 | 2 | The rest of `Kits/CleanCity/`: walls, roof props, ground, street furniture, palettes ([section 7](#7-the-cleancity-kit)) | Completes the benchmark's town |
 | 3 | Nature and park things from Poly Haven, cut down to budget ([section 8](#8-nature-and-park-things)) | The town's parks |
 | 4 | `Kits/DesertWestern/` ([section 9](#9-the-desertwestern-kit)) | The second flavour; proves a kit is only data to the generator |
+| 5 | `Kits/ArcCity/` described as whole buildings, then made lighter ([section 15](#15-whole-buildings-the-arccity-kit)) | The engine will stand each as one building on a lot |
 | Later | [Section 10](#10-later-not-to-be-started): listed so that choices now leave room. Not to be started | |
 
 ## 4. The contract for a building piece
@@ -244,3 +245,78 @@ After each stage, a short report:
 - **The contract of [section 4](#4-the-contract-for-a-building-piece) and the names** of pieces and materials. The engine's generator is written to them. If one cannot be kept, say so and stop; do not bend it quietly.
 - **The look.** It is the owner's eye that decides, on stage 1's previews.
 - **Anything not CC0.** There is no exception to make.
+
+## 15. Whole buildings: the ArcCity kit
+
+Added on 21 December 2026. `CleanCity`, `DesertWestern` and the nature models are on `main` (`7c62b35`); `DesertPalace`, `ArcCity` and Arc Gardens are held on `codex/desert-kits`. Merge `main` into that branch before going on, keeping the branch's `Assets.yaml` and `README.md` where the two differ.
+
+`ArcCity` cannot go through the engine's generator, which builds a box from flat 4 m wall pieces, and it does not need to. The owner has chosen to use it as it is: each assembled building becomes one scene, which a town stands on a lot as it stands a generated building ([the engine's design](https://github.com/EndlessL00p/MMOGED/blob/main/plan/Phase4ProductionRenderer/TownRecipe.md#74-a-whole-building)). The shells, the parts and the assemblies stay as they are. What the engine needs is the kit described the way the others are, and then less weight.
+
+### Part A: `Kits/ArcCity/Kit.yaml`
+
+One file the engine's converter reads, as it reads the other kits': pieces, materials, and now buildings. Have the script that writes `Modules.yaml` and `Assemblies.json` write it from the same data; those two may stay beside it.
+
+```yaml
+Kit: ArcCity
+Module: 4.0
+Storey: 3.0
+Pieces:
+  - {Name: MewsShell, File: MewsShell.gltf, Kind: Shell, Triangles: 11308, Materials: [Porcelain, Bronze]}
+  - {Name: LoungeBay, File: LoungeBay.gltf, Kind: Interior, Triangles: 2496, Materials: [GardenPalette, GardenGlass]}
+  - {Name: Wave, File: Wave.gltf, Kind: Volume, Size: [4, 3, 3], Triangles: 2312, Materials: [Porcelain, Bronze, Panorama]}
+Materials:
+  - {Name: Porcelain, Textures: Materials/Porcelain}
+  - {Name: GardenGlass, Textures: Materials/GardenPalette, Alpha: Blend, Opacity: 0.3}
+Buildings:
+  - Name: Mews
+    Bounds: [-18.0, -10.0, 18.0, 10.0]
+    Parts:
+      - {Piece: MewsShell, Position: [0.0, 0.0, 0.0], Yaw: 0.0, Scale: [1.0, 1.0, 1.0]}
+      - {Piece: LoungeBay, Position: [-9.9, 3.0, 5.2], Yaw: 3.141593, Scale: [1.0, 1.0, 1.0]}
+      - {Piece: CleanCity/Paving, Position: [-12.0, 0.0, 8.0], Yaw: 0.0, Scale: [1.0, 1.0, 1.0]}
+      - {Model: Nature/IslandTree02/IslandTree02.gltf, Position: [14.0, 0.0, 8.5], Yaw: 1.2, Scale: [0.9, 0.9, 0.9]}
+```
+
+The values above, the materials' names among them, are made up to show the form. Yours come from your data.
+
+- **`Kind`** keeps your own: `Shell`, `Interior`, `Furniture`, `Garden`, `Street` and `Stair`, and `Volume` for the first eleven modules. The engine puts `Interior`, `Furniture` and `Garden` parts under one entity it can leave out, so choose a part's kind by whether the building still reads without it.
+- **`Size`** on a `Volume` is in modules across, storeys up and modules deep. The engine does not use volumes yet; listing them now costs nothing.
+- **`Materials`** are the names each piece's file uses, in the order of its primitives, as in the other kits. A material that is seen through says `Alpha: Blend` with its `Opacity`. Three to a piece at most, as before.
+- **A building's frame** is yours: Y up, the ground at 0, the street side toward +Z. If an assembly faces another way, turn it in the file, not in a note.
+- **`Bounds`** are the least and greatest X and then Z of everything the building needs on the ground, its garden, its paving and its trees' crowns too: `[MinX, MinZ, MaxX, MaxZ]`, in metres. The engine makes the lot from them, so a part outside them stands on a neighbour's lot.
+- **A part** is a `Piece` of this kit by name, a piece of another kit as `Kit/Piece`, or a `Model` by its path from the repository's root. `Position`, then `Yaw` about +Y in radians, then `Scale`, as `Assemblies.json` has them now.
+- **`Check.py` fails** a building with a part whose bounds, placed, lie outside its `Bounds` or under the ground by more than 1 cm; a part that names a piece or a model that is not there; and a piece that breaks what [section 11](#11-scripts-checks-and-previews) asks of any exported file: one mesh, no node away from the origin, tangents, images outside the file. The wall's envelope and border of [section 4](#4-the-contract-for-a-building-piece) do not apply to these pieces.
+
+Push part A by itself. It changes no mesh, and it is all the engine's side waits for.
+
+### Part B: less weight
+
+Read from your files, the trees and borrowed pieces aside:
+
+| Building | Parts | Triangles | Of which its shell |
+| --- | --- | --- | --- |
+| `GardenHouse` | 63 | 51,756 | 5,308 |
+| `Mews` | 166 | 177,424 | 11,308 |
+| `Courtyard` | 196 | 232,864 | 16,300 |
+| `ParkResidence` | 241 | 316,024 | 23,788 |
+| `Exchange` | 399 | 596,140 | 28,816 |
+
+A `CleanCity` office of 241 pieces is about 45,000. The shells are not the weight, at a tenth of it or less: most of it is three parts used many times over, the two bays (about 2,500 triangles each, up to 155 in a building) and `FlowerCluster` (996, up to 163).
+
+| Part | Now | At most |
+| --- | --- | --- |
+| `LoungeBay`, `ReadingBay` | 2,496 and 2,544 | 800 |
+| `FlowerCluster` | 996 | 250 |
+| `LoungeSofa` | 864 | 300 |
+| A shell | 5,308 to 28,816 | 30,000, as they are |
+
+- **That brings the Exchange to about 200,000** and the others to about a third of what they are.
+- **A room behind glass is seen from the street,** through a pane, usually from below. Spend its triangles on what faces the glass, and let textures carry the rest.
+- **Show the owner before and after,** from the street and from across it, for one building, before doing the rest: the look is the owner's to judge, and these numbers are a budget, not a taste.
+
+### Not asked for
+
+- **The V2 studies** as engine pieces.
+- **Opaque glazing.** The engine draws glass that is seen through.
+- **Collision and levels of detail,** which the engine makes.
+- **Buildings generated from the eleven volumes** by rules. The owner and the engine's side will discuss that later; nothing here closes it.
