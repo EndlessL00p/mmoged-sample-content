@@ -294,6 +294,11 @@ Assets:
     Licence: CC0-1.0
     Made: Blender 5.3.1 from Source/CleanCity/Build.py
     Uses: [Materials/Grass]
+  - Path: Kits/CleanCity/Kit.yaml
+    Origin: Made
+    Author: OpenAI Codex
+    Licence: CC0-1.0
+    Made: Source/Check.py, from the kit's glTF files
   - Path: Nature/IslandTree01
     Origin: Library
     Name: Island Tree 01

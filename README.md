@@ -34,4 +34,14 @@ A kit for another biome's town is a new folder under `Kits/`.
 
 ## A pack
 
-A pack is a zip of everything but `Source/`, with `Assets.yaml` inside it, published as a release of this repository with its SHA-256. GitHub's own source archives leave LFS files out, so a pack is made by a script, which comes with the engine's step 3.
+A pack is a zip of everything but `Source/` and this repository's own documents, with `Assets.yaml` inside it, published as a release of this repository with its SHA-256. GitHub's own source archives leave LFS files out, so a pack is made by `Pack.py`:
+
+```
+python3 Pack.py --check          # every asset entered and CC0, and no LFS pointer left by a clone
+python3 Pack.py 2                # the check, then Packs/MMOGEDSampleContent-2.zip and its .sha256
+gh release create pack-2 Packs/MMOGEDSampleContent-2.zip Packs/MMOGEDSampleContent-2.zip.sha256
+```
+
+- **Covered:** a file has an entry of its own or its folder's. A glTF's buffers and images are the glTF's, so its `.bin` needs none.
+- **The same bytes** from the same files on any machine, so a pack made again has the hash the engine pins.
+- **The engine** names a pack by its version and hash in `cmake/MogDependencies.cmake`; a new pack is a new release, and the engine moves to it in a pull request of its own.
